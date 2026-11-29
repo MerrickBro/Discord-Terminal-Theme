@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.2.0
+ * @version 3.2.1
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.2.0";
+  --theme-version: "3.2.1";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -2808,7 +2808,7 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
 }
 
 /* == CALL TILES == */
-:is(.tile_Jawyqy, .tile_7NOr2f, .tileChild_7NOr2f, .content_7NOr2f, .videoWrapper_7NOr2f, .border_7NOr2f, .background_SZIJT_) {
+:is(.tile_Jawyqy, .tile_7NOr2f, .tile_xFRALB, .tileSizer_xFRALB, .tile_JPP66i, .root_vXFZs9, .tileChild_7NOr2f, .content_7NOr2f, .videoWrapper_7NOr2f, .border_7NOr2f, .background_SZIJT_) {
   border-radius: 0 !important;
 }
 
@@ -2817,6 +2817,12 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
   box-shadow: inset 0 0 28px -10px var(--profile-gradient-secondary-color, #b0e0ff) !important;
 }
 
+.root_vXFZs9 {
+  background: rgba(8, 14, 22, 0.35) !important;
+  box-shadow: inset 0 0 28px -10px #b0e0ff !important;
+}
+
+.root_vXFZs9::after,
 .background_SZIJT_::after {
   content: "";
   position: absolute;

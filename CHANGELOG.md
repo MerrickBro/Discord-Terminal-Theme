@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.2.1
+- The "Invite to Voice" call tile matches the user tiles: square, hollow and framed.
+
 ## 3.2.0
 - Call tiles are square and hollow, with the user's profile gradient as a thin frame and a soft inner glow.
 - Avatars on call tiles are square, fill 45% of the tile height and hide their decoration.
