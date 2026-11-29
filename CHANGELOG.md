@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1.4
+- Performance: the server list uses a plain dark tint instead of a blur.
+- The unread `*` markers on servers and DMs no longer blink. Blinking repainted the server list several times a second.
+
 ## 3.1.3
 - Voice avatars drop the leftover colored frame after joining a channel. Only the speaking pulse draws a ring.
 
