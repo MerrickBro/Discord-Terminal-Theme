@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.4
+- Performance: rules that recolored every element inside a button, tab, badge or menu item now only reach three levels down. The biggest one, the dark-text pass for filled controls, was the top cost in a style recalculation profile.
+- The new messages bar rules only match its own children.
+
 ## 3.0.3
 - Performance: no blur on panels that sit over scrolling content (account panel, message hover menu, new messages bar). They use a darker tint instead.
 - New `--mb-blur` setting. Set it to `none` to turn off every blur.
