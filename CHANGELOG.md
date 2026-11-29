@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.2
+- Performance: removed or narrowed the heaviest `:has()` selectors (code block labels, message bar, loading screen, status bars, blocked-user profiles).
+- Removed the full-screen flicker from the easter egg, since filtering the whole app caused repaints. The scanline sweep stays.
+- Links point to the renamed repo, `terminal-theme`.
+
 ## 3.0.1
 - The background image now lives in the repo (`assets/background.jpg`), so its link no longer expires.
 

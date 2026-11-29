@@ -1,9 +1,9 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.0.1
+ * @version 3.0.2
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
- * @source https://github.com/MerrickBro/discord-theme
+ * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
  */
 
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.0.1";
+  --theme-version: "3.0.2";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -36,7 +36,7 @@
   --site-frame: #33383d;
   --site-highlight: #b0ffe0;
   --site-dash: linear-gradient(to right, #b0e0ff 75%, transparent 25%);
-  --background-image: url("https://raw.githubusercontent.com/MerrickBro/discord-theme/main/assets/background.jpg");
+  --background-image: url("https://raw.githubusercontent.com/MerrickBro/terminal-theme/main/assets/background.jpg");
   --background-position: center;
   --background-size: cover;
   --background-attachment: fixed;
@@ -327,12 +327,12 @@ svg[class*="mask_"] > g:has(> svg > mask + rect[mask]) > :is(circle, g, path),
   display: none !important;
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect[mask]) {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect[mask]) {
   position: relative;
   --mb-anim-status: var(--offline-color);
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect[mask])::after {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect[mask])::after {
   content: "";
   position: absolute;
   top: 0;
@@ -343,16 +343,16 @@ svg[class*="mask_"] > g:has(> svg > mask + rect[mask]) > :is(circle, g, path),
   pointer-events: none;
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#45a366" i], [fill="#23a55a" i], [fill="#43b581" i])) { --mb-anim-status: var(--online-color); }
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i])) { --mb-anim-status: var(--idle-color); }
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i])) { --mb-anim-status: var(--dnd-color); }
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i])) { --mb-anim-status: var(--streaming-color); }
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#45a366" i], [fill="#23a55a" i], [fill="#43b581" i])) { --mb-anim-status: var(--online-color); }
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i])) { --mb-anim-status: var(--idle-color); }
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i])) { --mb-anim-status: var(--dnd-color); }
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i])) { --mb-anim-status: var(--streaming-color); }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask > rect[fill="white"]:first-child:not([width="10"])) {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask > rect[fill="white"]:first-child:not([width="10"])) {
   --mb-anim-status: var(--main-color);
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask > rect[fill="white"]:first-child:not([width="10"]))::after {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask > rect[fill="white"]:first-child:not([width="10"]))::after {
   animation: mbTypingBlink 1s steps(2, jump-none) infinite;
 }
 
@@ -666,7 +666,7 @@ html::before {
   box-shadow: none !important;
 }
 
-[class*="markup_"] pre::before {
+[class*="markup_"] pre > code::after {
   content: "[ CODE ]";
   position: absolute;
   top: 0;
@@ -679,32 +679,32 @@ html::before {
   border-bottom: 1px dashed rgba(176, 224, 255, 0.35);
 }
 
-[class*="markup_"] pre:has(:is(code.js, code.javascript, code.jsx))::before { content: "[ JS ]"; }
-[class*="markup_"] pre:has(:is(code.ts, code.typescript, code.tsx))::before { content: "[ TS ]"; }
-[class*="markup_"] pre:has(:is(code.py, code.python))::before { content: "[ PY ]"; }
-[class*="markup_"] pre:has(:is(code.lua, code.luau))::before { content: "[ LUA ]"; }
-[class*="markup_"] pre:has(:is(code.css, code.scss, code.less))::before { content: "[ CSS ]"; }
-[class*="markup_"] pre:has(:is(code.html, code.xml, code.svg))::before { content: "[ HTML ]"; }
-[class*="markup_"] pre:has(:is(code.json))::before { content: "[ JSON ]"; }
-[class*="markup_"] pre:has(:is(code.sh, code.bash, code.shell, code.zsh, code.console))::before { content: "[ SH ]"; }
-[class*="markup_"] pre:has(:is(code.ps1, code.powershell))::before { content: "[ PS ]"; }
-[class*="markup_"] pre:has(:is(code.c, code.h))::before { content: "[ C ]"; }
-[class*="markup_"] pre:has(:is(code.cpp, code.cc, code.cxx, code.hpp))::before { content: "[ C++ ]"; }
-[class*="markup_"] pre:has(:is(code.cs, code.csharp))::before { content: "[ C# ]"; }
-[class*="markup_"] pre:has(:is(code.java))::before { content: "[ JAVA ]"; }
-[class*="markup_"] pre:has(:is(code.kt, code.kotlin))::before { content: "[ KT ]"; }
-[class*="markup_"] pre:has(:is(code.rs, code.rust))::before { content: "[ RUST ]"; }
-[class*="markup_"] pre:has(:is(code.go, code.golang))::before { content: "[ GO ]"; }
-[class*="markup_"] pre:has(:is(code.sql))::before { content: "[ SQL ]"; }
-[class*="markup_"] pre:has(:is(code.md, code.markdown))::before { content: "[ MD ]"; }
-[class*="markup_"] pre:has(:is(code.yml, code.yaml))::before { content: "[ YAML ]"; }
-[class*="markup_"] pre:has(:is(code.toml))::before { content: "[ TOML ]"; }
-[class*="markup_"] pre:has(:is(code.ini))::before { content: "[ INI ]"; }
-[class*="markup_"] pre:has(:is(code.diff, code.patch))::before { content: "[ DIFF ]"; }
-[class*="markup_"] pre:has(:is(code.ansi))::before { content: "[ ANSI ]"; }
-[class*="markup_"] pre:has(:is(code.php))::before { content: "[ PHP ]"; }
-[class*="markup_"] pre:has(:is(code.rb, code.ruby))::before { content: "[ RB ]"; }
-[class*="markup_"] pre:has(:is(code.swift))::before { content: "[ SWIFT ]"; }
+[class*="markup_"] pre > code.js::after, [class*="markup_"] pre > code.javascript::after, [class*="markup_"] pre > code.jsx::after { content: "[ JS ]"; }
+[class*="markup_"] pre > code.ts::after, [class*="markup_"] pre > code.typescript::after, [class*="markup_"] pre > code.tsx::after { content: "[ TS ]"; }
+[class*="markup_"] pre > code.py::after, [class*="markup_"] pre > code.python::after { content: "[ PY ]"; }
+[class*="markup_"] pre > code.lua::after, [class*="markup_"] pre > code.luau::after { content: "[ LUA ]"; }
+[class*="markup_"] pre > code.css::after, [class*="markup_"] pre > code.scss::after, [class*="markup_"] pre > code.less::after { content: "[ CSS ]"; }
+[class*="markup_"] pre > code.html::after, [class*="markup_"] pre > code.xml::after, [class*="markup_"] pre > code.svg::after { content: "[ HTML ]"; }
+[class*="markup_"] pre > code.json::after { content: "[ JSON ]"; }
+[class*="markup_"] pre > code.sh::after, [class*="markup_"] pre > code.bash::after, [class*="markup_"] pre > code.shell::after, [class*="markup_"] pre > code.zsh::after, [class*="markup_"] pre > code.console::after { content: "[ SH ]"; }
+[class*="markup_"] pre > code.ps1::after, [class*="markup_"] pre > code.powershell::after { content: "[ PS ]"; }
+[class*="markup_"] pre > code.c::after, [class*="markup_"] pre > code.h::after { content: "[ C ]"; }
+[class*="markup_"] pre > code.cpp::after, [class*="markup_"] pre > code.cc::after, [class*="markup_"] pre > code.cxx::after, [class*="markup_"] pre > code.hpp::after { content: "[ C++ ]"; }
+[class*="markup_"] pre > code.cs::after, [class*="markup_"] pre > code.csharp::after { content: "[ C# ]"; }
+[class*="markup_"] pre > code.java::after { content: "[ JAVA ]"; }
+[class*="markup_"] pre > code.kt::after, [class*="markup_"] pre > code.kotlin::after { content: "[ KT ]"; }
+[class*="markup_"] pre > code.rs::after, [class*="markup_"] pre > code.rust::after { content: "[ RUST ]"; }
+[class*="markup_"] pre > code.go::after, [class*="markup_"] pre > code.golang::after { content: "[ GO ]"; }
+[class*="markup_"] pre > code.sql::after { content: "[ SQL ]"; }
+[class*="markup_"] pre > code.md::after, [class*="markup_"] pre > code.markdown::after { content: "[ MD ]"; }
+[class*="markup_"] pre > code.yml::after, [class*="markup_"] pre > code.yaml::after { content: "[ YAML ]"; }
+[class*="markup_"] pre > code.toml::after { content: "[ TOML ]"; }
+[class*="markup_"] pre > code.ini::after { content: "[ INI ]"; }
+[class*="markup_"] pre > code.diff::after, [class*="markup_"] pre > code.patch::after { content: "[ DIFF ]"; }
+[class*="markup_"] pre > code.ansi::after { content: "[ ANSI ]"; }
+[class*="markup_"] pre > code.php::after { content: "[ PHP ]"; }
+[class*="markup_"] pre > code.rb::after, [class*="markup_"] pre > code.ruby::after { content: "[ RB ]"; }
+[class*="markup_"] pre > code.swift::after { content: "[ SWIFT ]"; }
 
 [class*="markup_"] pre :is(code, div, [class*="shiki"], [class*="codeContainer"]) {
   width: auto !important;
@@ -1722,7 +1722,7 @@ span[class*="item__"][style*="height: 8px"]::after {
 }
 
 /* == MESSAGE BAR == */
-:is([class*="channelBottomBarArea_"], [class*="form_"]):has([class*="channelTextArea_"]):not([class*="user-profile-"] *):not(#mbx) {
+:is([class*="channelBottomBarArea_"], form[class*="form_"]):not([class*="user-profile-"] *):not(#mbx) {
   background: transparent !important;
 }
 
@@ -1737,8 +1737,8 @@ span[class*="item__"][style*="height: 8px"]::after {
 }
 
 [class*="channelTextArea_"]:not([class*="user-profile-"] *):not(#mbx) :is([class*="scrollableContainer_"], [class*="themedBackground_"], [class*="inner_"], [class*="textArea_"], [class*="buttons_"], [class*="attachWrapper_"]),
-:is([class*="channelBottomBarArea_"], [class*="form_"]):has([class*="channelTextArea_"]):not(#mbx)::before,
-:is([class*="channelBottomBarArea_"], [class*="form_"]):has([class*="channelTextArea_"]):not(#mbx)::after {
+:is([class*="channelBottomBarArea_"], form[class*="form_"]):not(#mbx)::before,
+:is([class*="channelBottomBarArea_"], form[class*="form_"]):not(#mbx)::after {
   background: transparent !important;
   background-color: transparent !important;
   box-shadow: none !important;
@@ -1812,17 +1812,17 @@ rect[mask*="svg-mask-status-offline"]:not(#mbx):not(#mbx2) {
   opacity: 0.25 !important;
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i]))::after {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i]))::after {
   -webkit-mask: var(--mb-status-dots);
   mask: var(--mb-status-dots);
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i]))::after {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i]))::after {
   -webkit-mask: var(--mb-status-cut);
   mask: var(--mb-status-cut);
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#84858d" i], [fill="#80848e" i], [fill="#747f8d" i]))::after {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#84858d" i], [fill="#80848e" i], [fill="#747f8d" i]))::after {
   opacity: 0.25;
 }
 
@@ -1849,7 +1849,7 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
   mask: var(--mb-status-cuts) !important;
 }
 
-[class*="wrapper_"][role="img"][style*="width: 32px"]:has(svg[class*="mask_"] > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i]))::after {
+[class*="wrapper_"][role="img"][style*="width: 32px"]:has(> svg[class*="mask_"] > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i]))::after {
   -webkit-mask: var(--mb-status-cuts);
   mask: var(--mb-status-cuts);
 }
@@ -2177,7 +2177,7 @@ svg[class*="thumb_9AraPt"] :is(rect, circle, path) {
 }
 
 a[aria-label^="Account is blocked"] img[class*="avatar_"],
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) :is([class*="header_"], [class*="profileHeader_"]) [class*="avatar_"] img,
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) :is([class*="header_"], [class*="profileHeader_"]) [class*="avatar_"] img,
 [class*="container_w6h4R2"]:has([class*="critical-primary_"]):not(:has([class*=" primary_"])) > [class*="wrapper_"] img,
 [class*="expanded_cKojhe"] [class*="message_"] [class*="contents_"] > img[class*="avatar_"] {
   content: var(--mb-loser-face) !important;
@@ -2187,8 +2187,8 @@ a[aria-label^="Account is blocked"] img[class*="avatar_"],
 
 a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"],
 [class*="expanded_cKojhe"] [class*="message_"] [class*="headerText_"] > [class*="username_"],
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="nickname_"],
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="userTagUsername_"],
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="nickname_"],
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="userTagUsername_"],
 [class*="container_w6h4R2"]:has([class*="critical-primary_"]):not(:has([class*=" primary_"])) [class*="description_"] > h3,
 [class*="container_w6h4R2"]:has([class*="critical-primary_"]):not(:has([class*=" primary_"])) [class*="description_"] strong {
   font-size: 0 !important;
@@ -2202,19 +2202,19 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   color: var(--mb-loser-red);
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="nickname_"]::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="nickname_"]::after {
   content: "LOSER";
   font-size: 1.25rem;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="displayName_"],
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="displayName_"],
 [class*="container_w6h4R2"]:has([class*="critical-primary_"]):not(:has([class*=" primary_"])) [class*="header_w6h4R2"] {
   position: relative !important;
   visibility: hidden !important;
   overflow: visible !important;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) :is([class*="displayName_"], [class*="nickname_"])::after,
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) :is([class*="displayName_"], [class*="nickname_"])::after,
 [class*="container_w6h4R2"]:has([class*="critical-primary_"]):not(:has([class*=" primary_"])) [class*="header_w6h4R2"]::after {
   content: "LOSER";
   position: absolute;
@@ -2228,7 +2228,7 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   animation: mbLoserFlicker 3s steps(1) infinite;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="nickname_"]::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="nickname_"]::after {
   position: static;
   font-size: 1.25rem;
 }
@@ -2240,7 +2240,7 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   96% { opacity: 0.5; }
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="userTagUsername_"]::after,
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="userTagUsername_"]::after,
 [class*="container_w6h4R2"]:has([class*="critical-primary_"]):not(:has([class*=" primary_"])) [class*="description_"] > h3::after {
   content: "loser.exe";
   font-size: 0.875rem;
@@ -2250,7 +2250,7 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   font-size: 1.25rem;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="banner_"][class*="fill_"] {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="banner_"][class*="fill_"] {
   background: repeating-linear-gradient(-45deg, rgba(218, 62, 68, 0.55) 0 12px, #080e16 12px 24px) !important;
   background-size: 34px 34px !important;
   animation: mbLoserStripes 1.2s linear infinite;
@@ -2260,11 +2260,11 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   to { background-position: 34px 0; }
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) :is([class*="header_"], [class*="profileHeaderBannerContainer_"]) > [class*="banner_"]:not([class*="fill_"]) {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) :is([class*="header_"], [class*="profileHeaderBannerContainer_"]) > [class*="banner_"]:not([class*="fill_"]) {
   position: relative !important;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) :is([class*="header_"], [class*="profileHeaderBannerContainer_"]) > [class*="banner_"]:not([class*="fill_"])::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) :is([class*="header_"], [class*="profileHeaderBannerContainer_"]) > [class*="banner_"]:not([class*="fill_"])::after {
   content: "[ CERTIFIED LOSER ]";
   position: absolute;
   top: 0;
@@ -2281,31 +2281,31 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   pointer-events: none;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="profileHeaderBannerContainer_"] > [class*="banner_"]:not([class*="fill_"])::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="profileHeaderBannerContainer_"] > [class*="banner_"]:not([class*="fill_"])::after {
   left: 150px;
   font-size: 18px;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) section[class*="section_"]:first-of-type :is(h2, h3) {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) section[class*="section_"]:first-of-type :is(h2, h3) {
   font-size: 0 !important;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) section[class*="section_"]:first-of-type :is(h2, h3)::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) section[class*="section_"]:first-of-type :is(h2, h3)::after {
   content: "LOSING SINCE";
   font-size: 0.75rem;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="empty_"] [class*="textContainer_"] > * {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="empty_"] [class*="textContainer_"] > * {
   font-size: 0 !important;
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="empty_"] [class*="textContainer_"] > h3::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="empty_"] [class*="textContainer_"] > h3::after {
   content: "LOSER has no activity. Shocking.";
   font-size: 1rem;
   color: var(--mb-loser-red);
 }
 
-:is([class*="inner_"], [class*="scrollerFade_"], [class*="profileContentInner_"]):has([class*="container_rLvdfN"]) [class*="empty_"] [class*="textContainer_"] > div::after {
+:is(:is([class*="inner_"], [class*="scrollerFade_"]):has(> [class*="body_"] > [class*="container_rLvdfN"]), [class*="profileContentInner_"]:has(> [class*="profileContentColumns_"] > main > [class*="profileBody_"] > [class*="container_rLvdfN"])) [class*="empty_"] [class*="textContainer_"] > div::after {
   content: "> no wins found. try again never.";
   font: 0.875rem/1.5 var(--code-font);
 }
@@ -2384,16 +2384,16 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
 }
 
 /* == LOADING SCREEN == */
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) {
   background: #080e16 !important;
   font-family: var(--code-font) !important;
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) > [class*="content_"] > video {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) > [class*="content_"] > video {
   display: none !important;
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) > [class*="content_"]::before {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) > [class*="content_"]::before {
   content: "> CONNECTING TO DISCORD GATEWAY";
   display: block;
   margin-bottom: 24px;
@@ -2410,37 +2410,37 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
   75% { content: "> CONNECTING TO DISCORD GATEWAY..._"; }
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="tipTitle_"] {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="tipTitle_"] {
   font: 700 12px/1.4 var(--code-font) !important;
   color: #b0e0ff !important;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="tipTitle_"]::before {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="tipTitle_"]::before {
   content: "[ ";
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="tipTitle_"]::after {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="tipTitle_"]::after {
   content: " ]";
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="tip_"]:not([class*="tipTitle_"]) {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="tip_"]:not([class*="tipTitle_"]) {
   font: 14px/1.5 var(--code-font) !important;
   color: var(--normal-text) !important;
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="tip_"]:not([class*="tipTitle_"])::before {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="tip_"]:not([class*="tipTitle_"])::before {
   content: "> ";
   color: #b0e0ff;
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="problems_"] {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="problems_"] {
   font-family: var(--code-font) !important;
   color: var(--muted-text) !important;
 }
 
-[class*="container_"]:has(> [class*="content_"] > video):has([class*="problems_"]) [class*="problems_"] a {
+[class*="container_"]:has(> [class*="content_"] > video + [class*="text_"]) [class*="problems_"] a {
   color: #b0e0ff !important;
 }
 
@@ -2539,24 +2539,11 @@ article[class*="embed"]:has([class*="embedProvider_"], [class*="embedVideo_"], i
   animation-delay: 30s;
 }
 
-#app-mount {
-  animation: mbScreenFlicker 180s steps(1) infinite;
-  animation-delay: 30s;
-}
-
 @keyframes mbScanSweep {
   0% { opacity: 0; transform: translateY(-10px); }
   0.1% { opacity: 1; }
   1.6% { opacity: 1; transform: translateY(100vh); }
   1.7%, 100% { opacity: 0; transform: translateY(100vh); }
-}
-
-@keyframes mbScreenFlicker {
-  0%, 100% { filter: none; }
-  1.65% { filter: brightness(1.25); }
-  1.72% { filter: none; }
-  1.78% { filter: brightness(0.85); }
-  1.84% { filter: none; }
 }
 
 /* == QUEST BAR == */

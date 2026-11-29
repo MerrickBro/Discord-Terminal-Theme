@@ -27,7 +27,7 @@ These are rendered from the theme file against mock Discord markup, so spacing c
 Instead of downloading the file, add this link in Settings, Themes, Online Themes:
 
 ```
-https://cdn.jsdelivr.net/gh/MerrickBro/discord-theme@main/MerrickBro-Terminal.theme.css
+https://cdn.jsdelivr.net/gh/MerrickBro/terminal-theme@main/MerrickBro-Terminal.theme.css
 ```
 
 jsDelivr can take up to 12 hours to pick up a new version. Open the same link with `purge.jsdelivr.net` in place of `cdn.jsdelivr.net` to refresh it right away.
