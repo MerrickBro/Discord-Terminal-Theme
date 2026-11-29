@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.0
+- Renamed to MerrickBro Terminal. The file is now `MerrickBro-Terminal.theme.css`.
+- Still built on ClearVision V7, which is credited in the header and README.
+
 ## 2.7.0
 - Server pills are thin square bars, and the selected one glows.
 - Mention badges are hollow red tags like `[3]`.

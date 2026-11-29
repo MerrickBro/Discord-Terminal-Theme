@@ -1,9 +1,9 @@
 /**
- * @name ClearVision V7 - MerrickBro
- * @author MerrickBro / ClearVision Team
- * @version 2.7.0
- * @description ClearVision V7 styled after the MerrickBro website.
- * @source https://github.com/ClearVision/ClearVision-v7
+ * @name MerrickBro Terminal
+ * @author MerrickBro
+ * @version 3.0.0
+ * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
+ * @source https://github.com/MerrickBro/discord-theme
  * @website https://merrickbro.org
  */
 
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "2.7.0";
+  --theme-version: "3.0.0";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;

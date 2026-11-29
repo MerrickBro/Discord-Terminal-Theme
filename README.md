@@ -1,4 +1,4 @@
-# MerrickBro Terminal Theme
+# MerrickBro Terminal
 
 A Discord theme built on [ClearVision V7](https://github.com/ClearVision/ClearVision-v7), restyled to match the retro CRT terminal look of [merrickbro.org](https://merrickbro.org).
 
@@ -15,12 +15,22 @@ These are rendered from the theme file against mock Discord markup, so spacing c
 ## --== Install ==--
 
 1. Install [Vencord](https://vencord.dev) (BetterDiscord should also work, since the theme imports ClearVision's BetterDiscord file).
-2. Download `ClearVision-MerrickBro.theme.css`.
+2. Download `MerrickBro-Terminal.theme.css`.
 3. Put it in your themes folder:
    - Vencord on Windows: `%AppData%\Vencord\themes`
    - BetterDiscord on Windows: `%AppData%\BetterDiscord\themes`
-4. In Discord, open Settings, then Themes, and enable **ClearVision V7 - MerrickBro**.
+4. In Discord, open Settings, then Themes, and enable **MerrickBro Terminal**.
 5. Press `Ctrl+R` to reload.
+
+### Auto-updating (Vencord)
+
+Instead of downloading the file, add this link in Settings, Themes, Online Themes:
+
+```
+https://cdn.jsdelivr.net/gh/MerrickBro/discord-theme@main/MerrickBro-Terminal.theme.css
+```
+
+jsDelivr can take up to 12 hours to pick up a new version. Open the same link with `purge.jsdelivr.net` in place of `cdn.jsdelivr.net` to refresh it right away.
 
 ## --== Features ==--
 
