@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.1.1
+- Loading screen: fixed after the 3.1.0 class rewrite, and it now plays a boot log (`> MERRICKBRO v3.1.1`, gateway, guilds, messages) above the tip.
+- Channel mentions like `# general` are tinted terminal tags like user mentions, instead of solid light blue.
+- Soundboard section headers (Favorites, Top Sounds) are dark with a thin frame instead of a solid fill.
+- The class rewrite now also matches classes from the same Discord module when a rule names several parts of one component.
+
 ## 3.1.0
 - Performance: about 1,170 loose class matches like `[class*="wrapper_"]` are now exact Discord class names. Loose matches made Discord recheck large parts of the page on every class change, which caused the scroll and hover lag.
 - Profile rules use the `user-profile-*` class names directly.
