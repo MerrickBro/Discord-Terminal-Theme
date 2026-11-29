@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.3
+- LOSER only applies to blocked users. Ignored users keep their real name and profile.
+- Profiles check for the plain "You blocked them" banner, which has no Unignore link. Collapsed messages check for the blocked icon instead of the ignored one.
+
 ## 3.2.2
 - The Favorites button in the server list shows its star again instead of the Discord logo.
 
