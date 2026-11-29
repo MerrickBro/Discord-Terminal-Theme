@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.5
+- Performance: the background image now ships already grayscale and dimmed (`assets/background-gray.jpg`), so Discord no longer runs a live filter on it while you scroll.
+- The message bar no longer blurs the messages scrolling behind it.
+- Profile popouts and the profile modal no longer use a `fixed` background.
+
 ## 3.0.4
 - Performance: rules that recolored every element inside a button, tab, badge or menu item now only reach three levels down. The biggest one, the dark-text pass for filled controls, was the top cost in a style recalculation profile.
 - The new messages bar rules only match its own children.
