@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.0.2
+ * @version 3.0.3
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.0.2";
+  --theme-version: "3.0.3";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -39,19 +39,20 @@
   --background-image: url("https://raw.githubusercontent.com/MerrickBro/terminal-theme/main/assets/background.jpg");
   --background-position: center;
   --background-size: cover;
-  --background-attachment: fixed;
+  --background-attachment: scroll;
+  --mb-blur: blur(4px);
   --background-filter: grayscale(1) brightness(0.86) contrast(1.04);
 
   --user-popout-image: var(--background-image);
   --user-popout-position: var(--background-position);
   --user-popout-size: var(--background-size);
-  --user-popout-attachment: var(--background-attachment);
+  --user-popout-attachment: fixed;
   --user-popout-filter: var(--background-filter);
 
   --user-modal-image: var(--background-image);
   --user-modal-position: var(--background-position);
   --user-modal-size: var(--background-size);
-  --user-modal-attachment: var(--background-attachment);
+  --user-modal-attachment: fixed;
   --user-modal-filter: var(--background-filter);
 
   --home-icon: url(https://clearvision.github.io/icons/discord.svg);
@@ -537,7 +538,7 @@ input {
   animation: mbBlink 1s steps(1, end) infinite;
 }
 
-[class*="interactive_"]:hover [class*="overflowTooltip_"] {
+[class*="interactive_"] [class*="overflowTooltip_"] {
   display: flex !important;
   align-items: center;
   white-space: nowrap;
@@ -1484,8 +1485,9 @@ span[class*="item__"][style*="height: 8px"]::after {
 
 /* == ACCOUNT PANEL == */
 [class*="panels_"] > [class*="container_"] {
-  -webkit-backdrop-filter: blur(4px) !important;
-  backdrop-filter: blur(4px) !important;
+  background-color: rgba(8, 14, 22, 0.85) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
 }
 
 [class*="panels_"] [class*="avatar_"] rect[mask*="svg-mask-status-"] {
@@ -1862,14 +1864,14 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
 /* == SEARCH BAR == */
 [class*="searchBar_"]:not(#mbx) {
   background: rgba(8, 14, 22, 0.12) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
-  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: var(--mb-blur) !important;
+  backdrop-filter: var(--mb-blur) !important;
   box-shadow: none !important;
 }
 
 form[class*="form_"]:has([class*="channelTextArea_"]):not(#mbx) {
-  -webkit-backdrop-filter: blur(4px) !important;
-  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: var(--mb-blur) !important;
+  backdrop-filter: var(--mb-blur) !important;
 }
 
 /* == SERVER FOLDERS == */
@@ -1924,8 +1926,8 @@ form[class*="form_"]:has([class*="channelTextArea_"]):not(#mbx) {
 /* == SERVER LIST BACKGROUND == */
 :is(nav[class*="guilds_"], [class*="guilds_pog62O"]):not(#mbx) {
   background: rgba(8, 14, 22, 0.28) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
-  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: var(--mb-blur) !important;
+  backdrop-filter: var(--mb-blur) !important;
 }
 
 :is(nav[class*="guilds_"], [class*="guilds_pog62O"]):not(#mbx) :is([class*="scroller_"], [class*="tree_"], [class*="itemsContainer_"]) {
@@ -1966,9 +1968,9 @@ form[class*="form_"]:has([class*="channelTextArea_"]):not(#mbx) {
 
 /* == MESSAGE QUICK MENU == */
 :is(.wrapper_Z0MHyc, .popover_DpHsW6, [class*="buttons_SY_P2T"] [class*="wrapper_"][role="group"]):not(#mbx) {
-  background: rgba(8, 14, 22, 0.55) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
-  backdrop-filter: blur(4px) !important;
+  background: rgba(8, 14, 22, 0.85) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
   border: 1px solid var(--site-frame) !important;
   border-radius: 0 !important;
   box-shadow: none !important;
@@ -2149,12 +2151,12 @@ svg[class*="thumb_9AraPt"] :is(rect, circle, path) {
 
 /* == NEW MESSAGES BAR == */
 :is([class*="newMessagesBar_"], [class*="jumpToPresentBar_"], [class*="messagesErrorBar_"]):not(#mbx) {
-  background: rgba(8, 14, 22, 0.55) !important;
+  background: rgba(8, 14, 22, 0.85) !important;
   border: 0 !important;
   border-radius: 0 !important;
   box-shadow: inset 0 0 0 1px #b0e0ff !important;
-  -webkit-backdrop-filter: blur(8px) !important;
-  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
 }
 
 :is([class*="newMessagesBar_"], [class*="jumpToPresentBar_"], [class*="messagesErrorBar_"]):not(#mbx) :is(button, span, div, [class*="barButton"]) {
@@ -2445,6 +2447,10 @@ a[aria-label^="Account is blocked"] [class*="name_"] [class*="overflow"]::after,
 }
 
 /* == EXTRAS: BADGES, PILLS, TYPING, EMBEDS == */
+[class*="privateChannels_"] li[class*="dm_"] {
+  contain: layout style;
+}
+
 :not([class*="none_"]):hover::-webkit-scrollbar-thumb {
   background: #b0e0ff !important;
 }

@@ -53,6 +53,7 @@ The settings at the top of the file control the main toggles:
 - `--boot-length`: how long the boot screen plays.
 - `--scanline-display`: set to `block` for a permanent scanline overlay.
 - `--background-image`: the chat background image.
+- `--mb-blur`: the glass blur. Set to `none` if Discord feels slow.
 - `--mb-loser-face`: the avatar image used for blocked users.
 
 ## --== Notes ==--

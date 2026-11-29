@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.3
+- Performance: no blur on panels that sit over scrolling content (account panel, message hover menu, new messages bar). They use a darker tint instead.
+- New `--mb-blur` setting. Set it to `none` to turn off every blur.
+- DM rows no longer change layout on hover, and each row is contained so hovering one doesn't re-lay out the list.
+- The main background no longer uses `fixed` attachment.
+
 ## 3.0.2
 - Performance: removed or narrowed the heaviest `:has()` selectors (code block labels, message bar, loading screen, status bars, blocked-user profiles).
 - Removed the full-screen flicker from the easter egg, since filtering the whole app caused repaints. The scanline sweep stays.
