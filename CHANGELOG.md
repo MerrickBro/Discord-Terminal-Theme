@@ -1,0 +1,49 @@
+# Changelog
+
+## 2.7.0
+- Server pills are thin square bars, and the selected one glows.
+- Mention badges are hollow red tags like `[3]`.
+- Reactions brighten on hover, and the count is blue.
+- The typing indicator reads `> X is typing_` without the bouncing dots.
+- Scrollbars stay dim until hovered.
+- Embeds get a dashed frame with a `[ LINK ]` or `[ EMBED ]` label.
+- Easter egg: a scanline sweep and CRT flicker every 3 minutes.
+
+## 2.6.1
+- Avatars in voice channels and on call tiles are square.
+
+## 2.6.0
+- Voice: a pulsing light blue ring around whoever is speaking replaces the green ring.
+- Loading screen: terminal-style connecting text and tips replace the spinner.
+
+## 2.5.0 - 2.5.2
+- The LOSER override applies to every blocked user instead of one hardcoded user.
+- It covers the DM list, all three profile views, the start of a DM, expanded blocked messages and the Blocked accounts list in Settings.
+
+## 2.4.7 - 2.4.13
+- Added a user override section with a joke name, avatar GIF, banner, profile text and chat touches.
+
+## 2.4.6
+- Fixed status bars turning back into circles after a status change.
+
+## 2.4.5
+- Removed the frame and the `[ IMG ]` label from image attachments.
+
+## 2.4.4
+- Code block headers show the language, like `[ LUA ]` or `[ JS ]`.
+
+## 2.4.3
+- Code blocks are a single square frame with a dark tinted header.
+
+## 2.4.2
+- The "new messages" and "jump to present" bars are hollow with a blur.
+
+## 2.4.1
+- Vencord plugin switches match the Discord switches.
+
+## 2.4.0 and earlier
+- Hollow square switches, permissions, quick menu, new messages line and server folders.
+- Glass message bar, search bar and server list.
+- Status bar styles for online, idle, Do Not Disturb, streaming, offline and typing.
+- Hollow buttons, selected tabs, bot tags, pinned messages and screen share.
+- Boot screen, palette, 3270 font, dashed dividers and the base terminal look.

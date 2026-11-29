@@ -1,0 +1,57 @@
+# MerrickBro Terminal Theme
+
+A Discord theme built on [ClearVision V7](https://github.com/ClearVision/ClearVision-v7), restyled to match the retro CRT terminal look of [merrickbro.org](https://merrickbro.org).
+
+Light blue `#b0e0ff` on dark `#080e16`, the IBM 3270 font, square frames, dashed dividers, `> ` prompts and a boot screen on startup.
+
+## --== Previews ==--
+
+These are rendered from the theme file against mock Discord markup, so spacing can differ slightly from the real client.
+
+| Voice and calls | Chat extras | Loading screen |
+| --- | --- | --- |
+| ![Voice](previews/voice.png) | ![Extras](previews/extras.png) | ![Loading](previews/loading.png) |
+
+## --== Install ==--
+
+1. Install [Vencord](https://vencord.dev) (BetterDiscord should also work, since the theme imports ClearVision's BetterDiscord file).
+2. Download `ClearVision-MerrickBro.theme.css`.
+3. Put it in your themes folder:
+   - Vencord on Windows: `%AppData%\Vencord\themes`
+   - BetterDiscord on Windows: `%AppData%\BetterDiscord\themes`
+4. In Discord, open Settings, then Themes, and enable **ClearVision V7 - MerrickBro**.
+5. Press `Ctrl+R` to reload.
+
+## --== Features ==--
+
+- **Boot screen:** an ASCII banner and a loading readout play when Discord starts.
+- **Status bars:** status shows as a flat bar instead of a dot. Online is solid, idle is dotted, Do Not Disturb has a cut, streaming has two cuts, offline is faded, and typing blinks.
+- **Hollow everything:** buttons, switches, tabs, menus, badges, reactions and tooltips are square and outlined, never solid fills.
+- **Glass panels:** the message bar, search bar, server list and account panel are see-through with a blur.
+- **Code blocks:** a header shows the language, like `[ LUA ]` or `[ JS ]`, and falls back to `[ CODE ]`.
+- **Voice:** a pulsing blue ring around whoever is speaking, square avatars, and framed call tiles.
+- **Loading screen:** `> CONNECTING TO DISCORD GATEWAY` with the tip shown as terminal text.
+- **Chat:** `> X is typing_`, `[3]` mention tags, square server pills, and `[ LINK ]` / `[ EMBED ]` labels.
+- **Blocked users:** anyone you have blocked shows as **LOSER** with a joke avatar and profile. This only changes your own client. Delete the `BLOCKED USERS: LOSER` section to remove it.
+- **Easter egg:** a faint scanline sweeps the screen every few minutes.
+
+## --== Customizing ==--
+
+The settings at the top of the file control the main toggles:
+
+- `--boot-screen`: set to `none` to skip the boot screen.
+- `--boot-length`: how long the boot screen plays.
+- `--scanline-display`: set to `block` for a permanent scanline overlay.
+- `--background-image`: the chat background image.
+- `--mb-loser-face`: the avatar image used for blocked users.
+
+## --== Notes ==--
+
+- The theme matches Discord's hashed class names. Discord updates can rename them, which breaks individual pieces until the theme is updated.
+- The default background image is a Discord attachment link, which can expire. Swap in your own image if the background goes blank.
+- Vencord may ask you to allow outside image hosts, such as the blocked-user GIF, the first time they load.
+
+## --== Credits ==--
+
+- [ClearVision Team](https://github.com/ClearVision/ClearVision-v7) for the base theme.
+- MerrickBro for the design and the site it is based on.
