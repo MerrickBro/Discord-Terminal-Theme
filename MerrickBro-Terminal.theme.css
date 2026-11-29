@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.2.1
+ * @version 3.2.2
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.2.1";
+  --theme-version: "3.2.2";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -2856,6 +2856,18 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
 
 .avatarWrapper_SZIJT_ > .avatarDecorationContainer_XpIUHy {
   display: none !important;
+}
+
+/* == FAVORITES ICON == */
+.childWrapper_JJ-hgR > svg.favoriteIcon_850pDF {
+  width: 20px !important;
+  height: 20px !important;
+  background: none !important;
+  color: #b0e0ff !important;
+}
+
+.childWrapper_JJ-hgR > svg.favoriteIcon_850pDF path {
+  display: inline !important;
 }
 
 /* == QUEST BAR == */

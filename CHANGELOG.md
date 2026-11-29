@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.2.2
+- The Favorites button in the server list shows its star again instead of the Discord logo.
+
 ## 3.2.1
 - The "Invite to Voice" call tile matches the user tiles: square, hollow and framed.
 
