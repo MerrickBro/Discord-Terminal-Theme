@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1.2
+- Soundboard headers lose the solid light blue fill, which came from the section wrapper.
+- The class rewrite was checked against a full Discord page. Every element now gets the same theme rules as in 3.0.5, which restores round avatars in a few spots, the voice badge and a divider color.
+
 ## 3.1.1
 - Loading screen: fixed after the 3.1.0 class rewrite, and it now plays a boot log (`> MERRICKBRO v3.1.1`, gateway, guilds, messages) above the tip.
 - Channel mentions like `# general` are tinted terminal tags like user mentions, instead of solid light blue.

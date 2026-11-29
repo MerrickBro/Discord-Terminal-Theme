@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.1.1
+ * @version 3.1.2
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.1.1";
+  --theme-version: "3.1.2";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -160,10 +160,10 @@ div[class^="stack"][aria-label="Servers"] [class^="listItem"] svg > mask {
 
 div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) svg foreignObject,
 div[class^="stack"][aria-label="Servers"] [class^="listItem"] svg foreignObject,
-div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) :is(.wrapperCommon_yOdhm_, .wrapperVisible_jdr5pz, .wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_),
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.wrapperCommon_yOdhm_, .wrapperVisible_jdr5pz, .wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_),
-div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) :is(.iconBase_Wx6SnQ, .iconContainer_TNyK-N, .iconContainer_bLMKT5, .iconContainer_ejC3ZL, .iconContainer_lh6aTV, .iconForeground_g6VwXp, .iconInactive_qqAqr1, .iconItem_Wx6SnQ, .iconLive_Wx6SnQ, .iconNoChannelInfo_Wx6SnQ, .iconSizeMini_qqAqr1, .iconVisibility_Wx6SnQ, .iconVisibility_yOdhm_, .iconWithChannelInfo_Wx6SnQ, .iconWrapper_ybUK7Z, .icon_5GqXgh, .icon_DpHsW6, .icon_F7qvhY, .icon_HigqCD, .icon_JJ-hgR, .icon_MRjIbW, .icon_TLgD1o, .icon_TNyK-N, .icon_qqAqr1, .icon_yOdhm_, .icon_ybUK7Z, .iconsContainer_zln_tS),
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.iconBase_Wx6SnQ, .iconContainer_TNyK-N, .iconContainer_bLMKT5, .iconContainer_ejC3ZL, .iconContainer_lh6aTV, .iconForeground_g6VwXp, .iconInactive_qqAqr1, .iconItem_Wx6SnQ, .iconLive_Wx6SnQ, .iconNoChannelInfo_Wx6SnQ, .iconSizeMini_qqAqr1, .iconVisibility_Wx6SnQ, .iconVisibility_yOdhm_, .iconWithChannelInfo_Wx6SnQ, .iconWrapper_ybUK7Z, .icon_5GqXgh, .icon_DpHsW6, .icon_F7qvhY, .icon_HigqCD, .icon_JJ-hgR, .icon_MRjIbW, .icon_TLgD1o, .icon_TNyK-N, .icon_qqAqr1, .icon_yOdhm_, .icon_ybUK7Z, .iconsContainer_zln_tS),
+div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) :is(.wrapperCommon_yOdhm_, .wrapperVisible_jdr5pz, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_),
+div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.wrapperCommon_yOdhm_, .wrapperVisible_jdr5pz, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_),
+div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) :is(.iconActiveSmol_qqAqr1, .iconBackgroundTierNone_4iua5s, .iconBadge_lMvXrQ, .iconBadge_rwEpIL, .iconBase_Wx6SnQ, .iconContainer_TNyK-N, .iconContainer_bLMKT5, .iconContainer_ejC3ZL, .iconContainer_lh6aTV, .iconContainer_v966Ys, .iconForeground_g6VwXp, .iconInactive_qqAqr1, .iconItem_Wx6SnQ, .iconLayout_v966Ys, .iconLive_Wx6SnQ, .iconNoChannelInfo_Wx6SnQ, .iconSizeMini_qqAqr1, .iconSizeSmol_qqAqr1, .iconSize_bLMKT5, .iconTierNone_4iua5s, .iconVisibility_Wx6SnQ, .iconVisibility_yOdhm_, .iconWithChannelInfo_Wx6SnQ, .iconWrapper_8_fPij, .iconWrapper_ybUK7Z, .icon_5GqXgh, .icon_DpHsW6, .icon_F7qvhY, .icon_HigqCD, .icon_Iy0c7A, .icon_JJ-hgR, .icon_MRjIbW, .icon_TLgD1o, .icon_TNyK-N, .icon_bLMKT5, .icon_i16Ad0, .icon_l-3BKx, .icon_lMvXrQ, .icon_qqAqr1, .icon_v966Ys, .icon_yOdhm_, .icon_ybUK7Z, .iconsContainer_zln_tS, .icons_TLgD1o),
+div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.iconActiveSmol_qqAqr1, .iconBackgroundTierNone_4iua5s, .iconBadge_lMvXrQ, .iconBadge_rwEpIL, .iconBase_Wx6SnQ, .iconContainer_TNyK-N, .iconContainer_bLMKT5, .iconContainer_ejC3ZL, .iconContainer_lh6aTV, .iconContainer_v966Ys, .iconForeground_g6VwXp, .iconInactive_qqAqr1, .iconItem_Wx6SnQ, .iconLayout_v966Ys, .iconLive_Wx6SnQ, .iconNoChannelInfo_Wx6SnQ, .iconSizeMini_qqAqr1, .iconSizeSmol_qqAqr1, .iconSize_bLMKT5, .iconTierNone_4iua5s, .iconVisibility_Wx6SnQ, .iconVisibility_yOdhm_, .iconWithChannelInfo_Wx6SnQ, .iconWrapper_8_fPij, .iconWrapper_ybUK7Z, .icon_5GqXgh, .icon_DpHsW6, .icon_F7qvhY, .icon_HigqCD, .icon_Iy0c7A, .icon_JJ-hgR, .icon_MRjIbW, .icon_TLgD1o, .icon_TNyK-N, .icon_bLMKT5, .icon_i16Ad0, .icon_l-3BKx, .icon_lMvXrQ, .icon_qqAqr1, .icon_v966Ys, .icon_yOdhm_, .icon_ybUK7Z, .iconsContainer_zln_tS, .icons_TLgD1o),
 :is(.folderPreviewGuildIconError_RTMSuZ, .folderPreviewGuildIcon_RTMSuZ) {
   border-radius: 0 !important;
   mask: none !important;
@@ -177,15 +177,15 @@ div[class^="stack"][aria-label="Servers"] [class^="listItem"] img,
 }
 
 /* Preserve round profile pictures and member avatars. */
-:is(.avatarDecorationContainer_XpIUHy, .avatarDecoration_XpIUHy, .avatarSmall_YUoOxm, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatar_2i8Bfm, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_z_gUBg) img,
-img:is(.avatarDecorationContainer_XpIUHy, .avatarDecoration_XpIUHy, .avatarSmall_YUoOxm, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatar_2i8Bfm, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_z_gUBg),
-:is(.avatarDecorationContainer_XpIUHy, .avatarDecoration_XpIUHy, .avatarSmall_YUoOxm, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatar_2i8Bfm, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_z_gUBg) foreignObject,
+:is(.avatarContainer_m-EqeQ, .avatarDecorationContainer_XpIUHy, .avatarDecoration_2i8Bfm, .avatarDecoration_XpIUHy, .avatarSmall_YUoOxm, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) img,
+img:is(.avatarContainer_m-EqeQ, .avatarDecorationContainer_XpIUHy, .avatarDecoration_2i8Bfm, .avatarDecoration_XpIUHy, .avatarSmall_YUoOxm, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg),
+:is(.avatarContainer_m-EqeQ, .avatarDecorationContainer_XpIUHy, .avatarDecoration_2i8Bfm, .avatarDecoration_XpIUHy, .avatarSmall_YUoOxm, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) foreignObject,
 :is(.userAvatarProgressBarContainer_4kkZbu, .userAvatarProgressBarUnitNum_4kkZbu, .userAvatarProgressBarUnit_4kkZbu, .userAvatar_SOkz0o, .userAvatar_YUoOxm, .userAvatar_nnjG9R, .userAvatar_so5RkR, .userAvatar_xIeVT2) {
   border-radius: 50% !important;
 }
 
 /* == SEPARATORS == */
-:is(.divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb),
+:is(.divider_4TfzT5, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb),
 :is(.sectionDividerWithBottom_ysO7Gy, .sectionDivider_dlyOyM, .sectionDivider_u88IQl, .sectionDivider_ysO7Gy) {
   border-color: rgba(176, 224, 255, 0.20) !important;
 }
@@ -207,7 +207,7 @@ img:is(.avatarDecorationContainer_XpIUHy, .avatarDecoration_XpIUHy, .avatarSmall
 
 .sidebarList_pog62O,
 :is(.chat_S4eA6_, .chat_UU236g, .chat_X2Cr6v, .chat_f8LWmr, .chat_fjXxyy, .chat_z_gUBg)[data-has-border],
-.panels_pog62O > :is(.container_0PLWhS, .container_0XT54_, .container_73Jh6f, .container_7LZP3_, .container_AFi54G, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_HigqCD, .container_HvmPE_, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_UU236g, .container_UcGqzv, .container_V8WkT_, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_nM9YUb, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rmCN9_, .container_uBE_E_, .container_w6h4R2, .container_y4ZEM5, .container_ybUK7Z, .container_yoCgi_):last-child {
+.panels_pog62O > :is(.container_0PLWhS, .container_0XT54_, .container_73Jh6f, .container_7LZP3_, .container_86es0b, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_HvmPE_, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_QSrt0b, .container_UU236g, .container_UcGqzv, .container_V8WkT_, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wo4EpK, .container_XH4OpX, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_nM9YUb, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rh88Fa, .container_rmCN9_, .container_uBE_E_, .container_w6h4R2, .container_y4ZEM5, .container_ybUK7Z, .container_yoCgi_):last-child {
   border: 2px solid var(--site-frame) !important;
   border-radius: 0 !important;
 }
@@ -324,16 +324,16 @@ svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .ma
 
 svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg:has(> mask + rect[mask]),
 svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g:has(> svg > mask + rect[mask]) > :is(circle, g, path),
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"] :is(:is(.dots_7N-Bri, .dots_C1dbpS, .dots_SOY5H6, .dots_U9Tvvz, .dots_d8EjQE, .dots_tPzYCm, .dots_x1LvFB), :is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg)) {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"] :is(:is(.dots_7N-Bri, .dots_C1dbpS, .dots_SOY5H6, .dots_U9Tvvz, .dots_d8EjQE, .dots_tPzYCm, .dots_x1LvFB), :is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg)) {
   display: none !important;
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect[mask]) {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect[mask]) {
   position: relative;
   --mb-anim-status: var(--offline-color);
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect[mask])::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect[mask])::after {
   content: "";
   position: absolute;
   top: 0;
@@ -344,16 +344,16 @@ svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .ma
   pointer-events: none;
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#45a366" i], [fill="#23a55a" i], [fill="#43b581" i])) { --mb-anim-status: var(--online-color); }
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i])) { --mb-anim-status: var(--idle-color); }
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i])) { --mb-anim-status: var(--dnd-color); }
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i])) { --mb-anim-status: var(--streaming-color); }
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#45a366" i], [fill="#23a55a" i], [fill="#43b581" i])) { --mb-anim-status: var(--online-color); }
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i])) { --mb-anim-status: var(--idle-color); }
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i])) { --mb-anim-status: var(--dnd-color); }
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i])) { --mb-anim-status: var(--streaming-color); }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask > rect[fill="white"]:first-child:not([width="10"])) {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask > rect[fill="white"]:first-child:not([width="10"])) {
   --mb-anim-status: var(--main-color);
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask > rect[fill="white"]:first-child:not([width="10"]))::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask > rect[fill="white"]:first-child:not([width="10"]))::after {
   animation: mbTypingBlink 1s steps(2, jump-none) infinite;
 }
 
@@ -532,7 +532,7 @@ input {
   50% { opacity: 0; }
 }
 
-:is(.interactive_7NOr2f, .interactive_ERB-Vv, .interactive_PqimkX, .interactive_ieJ4Sq, .interactive_kSdzCr, .interactive_nl_k3a, .interactive_uihtQs, .interactive_zln_tS):hover :is([class^="name_"], :is(.name_TBNqol, .name_TNyK-N, .name_yOdhm_)) > :first-child:not(.overflowTooltip_zln_tS)::after,
+:is(.interactive_7NOr2f, .interactive_ERB-Vv, .interactive_PqimkX, .interactive_ieJ4Sq, .interactive_kSdzCr, .interactive_nl_k3a, .interactive_uihtQs, .interactive_zln_tS):hover :is([class^="name_"], :is(.name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_yOdhm_)) > :first-child:not(.overflowTooltip_zln_tS)::after,
 :is(.interactive_7NOr2f, .interactive_ERB-Vv, .interactive_PqimkX, .interactive_ieJ4Sq, .interactive_kSdzCr, .interactive_nl_k3a, .interactive_uihtQs, .interactive_zln_tS):hover .overflowTooltip_zln_tS::after {
   content: "_";
   margin: 0 6px 0 0;
@@ -728,13 +728,13 @@ html::before {
   color: var(--site-highlight);
 }
 
-article[class*="embed"] {
+article:is(.embedMedia_XyW1ZT, .embedVideo_XyW1ZT, .embed_XyW1ZT) {
   position: relative;
   border-left: 0 !important;
   border-radius: 0 !important;
 }
 
-article[class*="embed"]::before {
+article:is(.embedMedia_XyW1ZT, .embedVideo_XyW1ZT, .embed_XyW1ZT)::before {
   content: "";
   position: absolute;
   top: 0;
@@ -744,7 +744,7 @@ article[class*="embed"]::before {
   background: linear-gradient(to bottom, #b0e0ff 75%, transparent 25%) top / 2px 40px repeat-y;
 }
 
-:is(.tooltip_0qTdvW, .tooltip_3_v8qp, .tooltip_CC244E, .tooltip_DpHsW6, .tooltip_GfO64Z, .tooltip_H5ozaj, .tooltip_SpSKQU, .tooltip_V8Qcsn, .tooltip_ZDdyhE, .tooltip_aWZQh8, .tooltip_j9Vvzj, .tooltip_k8jyN7, .tooltip_nJXYWe, .tooltip_pfW0SY, .tooltip_rw6y68, .tooltip_t3sUMN)[role="tooltip"] {
+.tooltip_j9Vvzj[role="tooltip"] {
   background: #080e16 !important;
   border: 1px solid #b0e0ff !important;
   border-radius: 0 !important;
@@ -752,27 +752,27 @@ article[class*="embed"]::before {
   box-shadow: none !important;
 }
 
-:is(.tooltip_0qTdvW, .tooltip_3_v8qp, .tooltip_CC244E, .tooltip_DpHsW6, .tooltip_GfO64Z, .tooltip_H5ozaj, .tooltip_SpSKQU, .tooltip_V8Qcsn, .tooltip_ZDdyhE, .tooltip_aWZQh8, .tooltip_j9Vvzj, .tooltip_k8jyN7, .tooltip_nJXYWe, .tooltip_pfW0SY, .tooltip_rw6y68, .tooltip_t3sUMN)[role="tooltip"] {
+.tooltip_j9Vvzj[role="tooltip"] {
   max-width: 420px !important;
 }
 
-:is(.tooltip_3_v8qp, .tooltip_ZDdyhE)[role="tooltip"] :is(.tooltipContent_3_v8qp, .tooltipContent_HENDxa, .tooltipContent_ZDdyhE) {
+:is(.tooltip_3_v8qp, .tooltip_ZDdyhE, .tooltip_j9Vvzj)[role="tooltip"] :is(.tooltipContent_3_v8qp, .tooltipContent_HENDxa, .tooltipContent_ZDdyhE) {
   display: flex;
   align-items: center;
   max-width: 420px !important;
 }
 
-:is(.tooltip_3_v8qp, .tooltip_ZDdyhE)[role="tooltip"]:has(.guildTooltipWrapper__-eZlF, .rowGuildName__-eZlF) :is(.tooltipContent_3_v8qp, .tooltipContent_HENDxa, .tooltipContent_ZDdyhE),
-:is(.tooltip_3_v8qp, .tooltip_ZDdyhE)[role="tooltip"] :is(.guildTooltipWrapper__-eZlF, .rowGuildName__-eZlF) {
+:is(.tooltip_3_v8qp, .tooltip_ZDdyhE, .tooltip_j9Vvzj)[role="tooltip"]:has(.guildTooltipWrapper__-eZlF, .rowGuildName__-eZlF) :is(.tooltipContent_3_v8qp, .tooltipContent_HENDxa, .tooltipContent_ZDdyhE),
+:is(.tooltip_3_v8qp, .tooltip_ZDdyhE, .tooltip_j9Vvzj)[role="tooltip"] :is(.guildTooltipWrapper__-eZlF, .rowGuildName__-eZlF) {
   white-space: nowrap;
 }
 
-:is(.tooltip_3_v8qp, .tooltip_ZDdyhE)[role="tooltip"] :is(.tooltipContent_3_v8qp, .tooltipContent_HENDxa, .tooltipContent_ZDdyhE)::before {
+:is(.tooltip_3_v8qp, .tooltip_ZDdyhE, .tooltip_j9Vvzj)[role="tooltip"] :is(.tooltipContent_3_v8qp, .tooltipContent_HENDxa, .tooltipContent_ZDdyhE)::before {
   content: ">\00a0";
   flex: none;
 }
 
-:is(.tooltip_0qTdvW, .tooltip_3_v8qp)[role="tooltip"] :is(.tooltipPointer_0qTdvW, .tooltipPointer_3_v8qp) {
+:is(.tooltip_0qTdvW, .tooltip_3_v8qp, .tooltip_j9Vvzj)[role="tooltip"] :is(.tooltipPointer_0qTdvW, .tooltipPointer_3_v8qp) {
   display: none !important;
 }
 
@@ -819,7 +819,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   animation: mbBlink 1.2s steps(1, end) infinite;
 }
 
-:is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg) :is(.text_U9Tvvz, .text_jPuNMC, .text_k8jyN7, .text_lh6aTV, .text_oJAkDB)::after {
+:is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg) :is(.text_BFMMcK, .text_U9Tvvz, .text_Ybsmt1, .text_jPuNMC, .text_k8jyN7, .text_lh6aTV, .text_oJAkDB)::after {
   content: "";
   display: inline-block;
   width: 0.55em;
@@ -832,7 +832,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 
 .mention,
 .channelMention,
-.markup_ku1OHH :is(.mentionButton_rE8-46, .mentionIcon_rE8-46, .mentionLimitContainer_QSBA8Q, .mentionLimitIconContainer_QSBA8Q, .mentionLimitIcon_QSBA8Q, .mentionLimitTextContainer_QSBA8Q, .mention_0qTdvW, .mention_5w784r, .mention_Fy2P0m, .mention_oJAkDB, .mentioned_SY_P2T, .mentionsBadge_iclnS3, .mentionsBar_t1P8Sn)[role="button"] {
+.markup_ku1OHH .mentioned_SY_P2T[role="button"] {
   background: rgba(176, 224, 255, 0.14) !important;
   color: #b0e0ff !important;
   border-radius: 0 !important;
@@ -844,9 +844,9 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 .channelMention > *,
 .channelMention > * > *,
 .channelMention > * > * > *,
-.markup_ku1OHH :is(.mentionButton_rE8-46, .mentionIcon_rE8-46, .mentionLimitContainer_QSBA8Q, .mentionLimitIconContainer_QSBA8Q, .mentionLimitIcon_QSBA8Q, .mentionLimitTextContainer_QSBA8Q, .mention_0qTdvW, .mention_5w784r, .mention_Fy2P0m, .mention_oJAkDB, .mentioned_SY_P2T, .mentionsBadge_iclnS3, .mentionsBar_t1P8Sn)[role="button"] > *,
-.markup_ku1OHH :is(.mentionButton_rE8-46, .mentionIcon_rE8-46, .mentionLimitContainer_QSBA8Q, .mentionLimitIconContainer_QSBA8Q, .mentionLimitIcon_QSBA8Q, .mentionLimitTextContainer_QSBA8Q, .mention_0qTdvW, .mention_5w784r, .mention_Fy2P0m, .mention_oJAkDB, .mentioned_SY_P2T, .mentionsBadge_iclnS3, .mentionsBar_t1P8Sn)[role="button"] > * > *,
-.markup_ku1OHH :is(.mentionButton_rE8-46, .mentionIcon_rE8-46, .mentionLimitContainer_QSBA8Q, .mentionLimitIconContainer_QSBA8Q, .mentionLimitIcon_QSBA8Q, .mentionLimitTextContainer_QSBA8Q, .mention_0qTdvW, .mention_5w784r, .mention_Fy2P0m, .mention_oJAkDB, .mentioned_SY_P2T, .mentionsBadge_iclnS3, .mentionsBar_t1P8Sn)[role="button"] > * > * > * {
+.markup_ku1OHH .mentioned_SY_P2T[role="button"] > *,
+.markup_ku1OHH .mentioned_SY_P2T[role="button"] > * > *,
+.markup_ku1OHH .mentioned_SY_P2T[role="button"] > * > * > * {
   color: inherit !important;
   -webkit-text-fill-color: currentColor !important;
   background: none !important;
@@ -856,7 +856,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 
 .mention,
 .channelMention,
-.markup_ku1OHH :is(.mentionButton_rE8-46, .mentionIcon_rE8-46, .mentionLimitContainer_QSBA8Q, .mentionLimitIconContainer_QSBA8Q, .mentionLimitIcon_QSBA8Q, .mentionLimitTextContainer_QSBA8Q, .mention_0qTdvW, .mention_5w784r, .mention_Fy2P0m, .mention_oJAkDB, .mentioned_SY_P2T, .mentionsBadge_iclnS3, .mentionsBar_t1P8Sn)[role="button"] {
+.markup_ku1OHH .mentioned_SY_P2T[role="button"] {
   -webkit-text-fill-color: currentColor !important;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
@@ -865,7 +865,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 
 .mention:hover,
 .channelMention:hover,
-.markup_ku1OHH :is(.mentionButton_rE8-46, .mentionIcon_rE8-46, .mentionLimitContainer_QSBA8Q, .mentionLimitIconContainer_QSBA8Q, .mentionLimitIcon_QSBA8Q, .mentionLimitTextContainer_QSBA8Q, .mention_0qTdvW, .mention_5w784r, .mention_Fy2P0m, .mention_oJAkDB, .mentioned_SY_P2T, .mentionsBadge_iclnS3, .mentionsBar_t1P8Sn)[role="button"]:hover {
+.markup_ku1OHH .mentioned_SY_P2T[role="button"]:hover {
   background: #b0e0ff !important;
   color: #1f2325 !important;
 }
@@ -880,15 +880,15 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 }
 
 /* == SETTINGS SIDEBAR == */
-.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2),
-.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) > *,
-.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) > * > *,
-.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) > * > * > * {
+.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2),
+.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) > *,
+.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) > * > *,
+.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) > * > * > * {
   color: #b0e0ff !important;
   text-transform: uppercase;
 }
 
-.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2):not(:is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_lh6aTV, .header_oITdBA, .header_w6h4R2))::before {
+.sidebarRegion_jnk11m :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2):not(:is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) :is(.header_2i8Bfm, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_lh6aTV, .header_oITdBA, .header_w6h4R2))::before {
   content: ">\00a0";
 }
 
@@ -1503,7 +1503,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 }
 
 .pollContainer_YUQhib,
-.pollContainer_YUQhib > :is(.container_0PLWhS, .container_73Jh6f, .container_AFi54G, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_NKPmfZ, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_nM9YUb, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_w6h4R2, .container_y4ZEM5, .container_ybUK7Z) {
+.pollContainer_YUQhib > :is(.container_0PLWhS, .container_73Jh6f, .container_86es0b, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_QSrt0b, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wo4EpK, .container_XH4OpX, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_nM9YUb, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rh88Fa, .container_w6h4R2, .container_y4ZEM5, .container_ybUK7Z) {
   border-radius: 0 !important;
 }
 
@@ -1517,12 +1517,12 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   box-shadow: inset 0 0 0 1px rgba(176, 224, 255, 0.45);
 }
 
-.membersWrap_86es0b :is(.selected_0XT54_, .selected_6zZYhF, .selected_8GP31u, .selected_IhyaN_, .selected_J1Adu_, .selected_JJ-hgR, .selected__o8_Xq, .selected_nl_k3a),
-.membersWrap_86es0b :is(.selected_0XT54_, .selected_6zZYhF, .selected_8GP31u, .selected_IhyaN_, .selected_J1Adu_, .selected_JJ-hgR, .selected__o8_Xq, .selected_nl_k3a) :is(.childContainer_J1Adu_, .childContainer_d3vyhc) {
+.membersWrap_86es0b :is(.selected_0XT54_, .selected_6zZYhF, .selected_8GP31u, .selected_IaPwK5, .selected_IhyaN_, .selected_J1Adu_, .selected_JJ-hgR, .selected_Wx6SnQ, .selected__o8_Xq, .selected_nl_k3a, .selected_ybUK7Z),
+.membersWrap_86es0b :is(.selected_0XT54_, .selected_6zZYhF, .selected_8GP31u, .selected_IaPwK5, .selected_IhyaN_, .selected_J1Adu_, .selected_JJ-hgR, .selected_Wx6SnQ, .selected__o8_Xq, .selected_nl_k3a, .selected_ybUK7Z) :is(.childContainer_J1Adu_, .childContainer_d3vyhc) {
   background: transparent !important;
 }
 
-.membersWrap_86es0b :is(.member_86es0b, .member_Iy0c7A):has(:is(.selected_6zZYhF, .selected_8GP31u, .selected_JJ-hgR, .selected__o8_Xq, .selected_nl_k3a)) {
+.membersWrap_86es0b :is(.member_86es0b, .member_Iy0c7A):has(:is(.selected_6zZYhF, .selected_8GP31u, .selected_IaPwK5, .selected_JJ-hgR, .selected_Wx6SnQ, .selected__o8_Xq, .selected_nl_k3a, .selected_ybUK7Z)) {
   box-shadow: inset 0 0 0 2px #b0e0ff !important;
 }
 
@@ -1540,17 +1540,17 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 }
 
 /* == FORUMS == */
-.mainCard_BkGrJJ :is(.container_0PLWhS, .container_73Jh6f, .container_AFi54G, .container_BkGrJJ, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_NKPmfZ, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_nM9YUb, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_w6h4R2, .container_x1LvFB, .container_y4ZEM5, .container_ybUK7Z):has(.postBody_x1LvFB):not(:has(:is(.container_0PLWhS, .container_73Jh6f, .container_AFi54G, .container_BkGrJJ, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_NKPmfZ, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_nM9YUb, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_w6h4R2, .container_x1LvFB, .container_y4ZEM5, .container_ybUK7Z) .postBody_x1LvFB)) {
+.mainCard_BkGrJJ :is(.container_0PLWhS, .container_73Jh6f, .container_86es0b, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_BkGrJJ, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_QSrt0b, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wo4EpK, .container_XH4OpX, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_nM9YUb, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rh88Fa, .container_w6h4R2, .container_x1LvFB, .container_y4ZEM5, .container_ybUK7Z):has(.postBody_x1LvFB):not(:has(:is(.container_0PLWhS, .container_73Jh6f, .container_86es0b, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_BkGrJJ, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_QSrt0b, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wo4EpK, .container_XH4OpX, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_nM9YUb, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rh88Fa, .container_w6h4R2, .container_x1LvFB, .container_y4ZEM5, .container_ybUK7Z) .postBody_x1LvFB)) {
   border-radius: 0 !important;
   border: 1px solid var(--site-frame) !important;
   background: rgba(8, 14, 22, 0.7) !important;
 }
 
-.mainCard_BkGrJJ :is(.container_0PLWhS, .container_73Jh6f, .container_AFi54G, .container_BkGrJJ, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_NKPmfZ, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_nM9YUb, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_w6h4R2, .container_x1LvFB, .container_y4ZEM5, .container_ybUK7Z):has(.postBody_x1LvFB):hover {
+.mainCard_BkGrJJ :is(.container_0PLWhS, .container_73Jh6f, .container_86es0b, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_BkGrJJ, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_QSrt0b, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wo4EpK, .container_XH4OpX, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_nM9YUb, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rh88Fa, .container_w6h4R2, .container_x1LvFB, .container_y4ZEM5, .container_ybUK7Z):has(.postBody_x1LvFB):hover {
   border-color: #b0e0ff !important;
 }
 
-.mainCard_BkGrJJ :is(.header_2i8Bfm, .header_6bgemo, .header_6zZYhF, .header_81IzEA, .header_BTjcfU, .header_BkGrJJ, .header_EMttMj, .header_GDNGH2, .header_HsOb2X, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_OlkxSE, .header_Q-iJgG, .header_QF5mJe, .header_QuyFfp, .header_RcUYeB, .header_S_xUx6, .header_UpEWJT, .header_ZlNLGi, .header__xoAVS, .header_c0tu5x, .header_d6Z3Ps, .header_du1EY3, .header_iar92T, .header_lh6aTV, .header_mZNRSI, .header_oITdBA, .header_srE3KQ, .header_tVJ6Al, .header_ueMQpU, .header_w6h4R2, .header_wRblFq, .header_x1LvFB, .header_zRLjtn) :is(.title_1hp6hz, .title_3zSH5d, .title_6bgemo, .title_81IzEA, .title_BTjcfU, .title_GDNGH2, .title_HsOb2X, .title_LnjVAX, .title_N-Y7ZJ, .title_OlkxSE, .title_Q-iJgG, .title_QF5mJe, .title_QuyFfp, .title_RcUYeB, .title_TLgD1o, .title_UpEWJT, .title_ZlNLGi, .title__xoAVS, .title_c0tu5x, .title_d6Z3Ps, .title_du1EY3, .title_iar92T, .title_mZNRSI, .title_srE3KQ, .title_tVJ6Al, .title_ueMQpU, .title_wRblFq, .title_x1LvFB, .title_ybUK7Z, .title_zRLjtn, .title_z_gUBg)::before {
+.mainCard_BkGrJJ :is(.header_2i8Bfm, .header_6bgemo, .header_6zZYhF, .header_81IzEA, .header_BTjcfU, .header_BkGrJJ, .header_EMttMj, .header_GDNGH2, .header_HsOb2X, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_OlkxSE, .header_Q-iJgG, .header_QF5mJe, .header_QuyFfp, .header_RcUYeB, .header_S_xUx6, .header_UpEWJT, .header_XH4OpX, .header_ZlNLGi, .header__xoAVS, .header_c0tu5x, .header_d6Z3Ps, .header_du1EY3, .header_iar92T, .header_lh6aTV, .header_mZNRSI, .header_oITdBA, .header_srE3KQ, .header_tVJ6Al, .header_ueMQpU, .header_w6h4R2, .header_wRblFq, .header_x1LvFB, .header_zRLjtn) :is(.title_1hp6hz, .title_3zSH5d, .title_6bgemo, .title_81IzEA, .title_BTjcfU, .title_GDNGH2, .title_HsOb2X, .title_LnjVAX, .title_N-Y7ZJ, .title_OlkxSE, .title_Q-iJgG, .title_QF5mJe, .title_QuyFfp, .title_RcUYeB, .title_TLgD1o, .title_UpEWJT, .title_ZlNLGi, .title__xoAVS, .title_c0tu5x, .title_d6Z3Ps, .title_du1EY3, .title_iar92T, .title_mZNRSI, .title_srE3KQ, .title_tVJ6Al, .title_ueMQpU, .title_wRblFq, .title_x1LvFB, .title_ybUK7Z, .title_zRLjtn, .title_z_gUBg)::before {
   content: ">\00a0";
   color: #b0e0ff;
 }
@@ -1581,12 +1581,12 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   box-shadow: inset 0 0 0 1px #b0e0ff !important;
 }
 
-:is(.categorySection_3dKq9h, .categorySection_6c9R7U, .categorySection_jerwYp) :is(.header_2i8Bfm, .header_6c9R7U, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_jerwYp, .header_lh6aTV, .header_oITdBA, .header_w6h4R2)::before {
+:is(.categorySection_3dKq9h, .categorySection_6c9R7U, .categorySection_jerwYp) :is(.header_2i8Bfm, .header_6c9R7U, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_jerwYp, .header_lh6aTV, .header_oITdBA, .header_w6h4R2)::before {
   content: ">\00a0";
   color: #b0e0ff;
 }
 
-:is(.categorySection_3dKq9h, .categorySection_6c9R7U, .categorySection_jerwYp) :is(.header_2i8Bfm, .header_6c9R7U, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_jerwYp, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) {
+:is(.categorySection_3dKq9h, .categorySection_6c9R7U, .categorySection_jerwYp) :is(.header_2i8Bfm, .header_6c9R7U, .header_6zZYhF, .header_EMttMj, .header_NOlkhE, .header_NcvRRg, .header_S_xUx6, .header_XH4OpX, .header_jerwYp, .header_lh6aTV, .header_oITdBA, .header_w6h4R2) {
   color: #b0e0ff !important;
   text-transform: uppercase;
 }
@@ -1686,21 +1686,21 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   content: "[ AUDIO ]";
 }
 
-:is(.message_4aSOFi, .message_N3Anbl, .message_SOY5H6, .message_SY_P2T, .message_aTnRjo, .message_n-yNGx) > :is(.container_-6JdM0, .container_0PLWhS, .container_0XT54_, .container_0v8Ae1, .container_1n_2Do, .container_3s6r26, .container_44CjOo, .container_4aSOFi, .container_4dy_KE, .container_5TW5x6, .container_6FIOtX, .container_6J1QX8, .container_73Jh6f, .container_7LZP3_, .container_9-OcBK, .container_AFi54G, .container_CJLDJI, .container_DGtEk4, .container_FgrH4y, .container_GDNGH2, .container_GNEh_C, .container_Gl6U0S, .container_GsRAr8, .container_HigqCD, .container_HvmPE_, .container_IEutSJ, .container_IM8diO, .container_IqWmhA, .container_IsyawZ, .container_J1Adu_, .container_J9WkLo, .container_Kou47m, .container_LDGylj, .container_Lb4UkJ, .container_MtE6ff, .container_N3Anbl, .container_NKPmfZ, .container_Nb2C1J, .container_NedsCW, .container_RkOlfb, .container_SOY5H6, .container_U6yR7S, .container_UDm8JL, .container_UGGrx1, .container_UcGqzv, .container_V7nUkK, .container_V8WkT_, .container_VXPAMp, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wn95fS, .container_X0BdZm, .container_XFjmsP, .container_YUQhib, .container_YuplL1, .container_ZIorr0, .container_ZVQtq6, .container_aTnRjo, .container_aW7QJp, .container_bLMKT5, .container_bkb4-7, .container_cxf5TV, .container_eGA28Q, .container_ejC3ZL, .container_fCvIuH, .container_fzXO3p, .container_g6VwXp, .container_gm1x0B, .container_isqatr, .container_jgBSi6, .container_kQORUk, .container_kRH1UI, .container_mwdTRW, .container_nM9YUb, .container_oCxUd2, .container_oDjP9R, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_qIIk0K, .container_qZFuGA, .container_rLvdfN, .container_reDhww, .container_rfDq2B, .container_rmCN9_, .container_srJQZC, .container_tPzYCm, .container_tvVoIN, .container_uBE_E_, .container_uFkqU2, .container_vW8dhG, .container_vo2STs, .container_w6h4R2, .container_wH1nhw, .container_x1LvFB, .container_x3HD6i, .container_xs4xcr, .container_xsx8ic, .container_y4ZEM5, .container_yH_g_W, .container_ybUK7Z, .container_yoCgi_, .container_zS9TPG) > :is(.iconContainer_0v8Ae1, .iconContainer_1n_2Do, .iconContainer_3s6r26, .iconContainer_6J1QX8, .iconContainer_EkmWN_, .iconContainer_FgrH4y, .iconContainer_GsRAr8, .iconContainer_NhnBvM, .iconContainer_TNyK-N, .iconContainer_V7nUkK, .iconContainer_VXPAMp, .iconContainer_Wn95fS, .iconContainer_bLMKT5, .iconContainer_bbJCi7, .iconContainer_cxf5TV, .iconContainer_eGA28Q, .iconContainer_ejC3ZL, .iconContainer_fCvIuH, .iconContainer_hm_rAU, .iconContainer_isqatr, .iconContainer_lh6aTV, .iconContainer_n-yNGx, .iconContainer_q-l2Gj, .iconContainer_tVJ6Al, .iconContainer_tvVoIN, .iconContainer_xs4xcr, .iconContainer_xsx8ic, .iconContainer_yH_g_W, .iconContainer_zgsiD2) ~ :is(.content_-6JdM0, .content_44CjOo, .content_4aSOFi, .content_4dy_KE, .content_5TW5x6, .content_6FIOtX, .content_9-OcBK, .content_DGtEk4, .content_GNEh_C, .content_IM8diO, .content_IsyawZ, .content_J1Adu_, .content_J9WkLo, .content_Kou47m, .content_LDGylj, .content_Lb4UkJ, .content_MRjIbW, .content_MtE6ff, .content_Nb2C1J, .content_NedsCW, .content_NhnBvM, .content_RkOlfb, .content_TBNqol, .content_U6yR7S, .content_UDm8JL, .content_UGGrx1, .content_Wn95fS, .content_X0BdZm, .content_XFjmsP, .content_YUoOxm, .content_YuplL1, .content_ZIorr0, .content_ZVQtq6, .content_aW7QJp, .content_bLMKT5, .content_bbJCi7, .content_bkb4-7, .content_fzXO3p, .content_gm1x0B, .content_hm_rAU, .content_jgBSi6, .content_mwdTRW, .content_n-yNGx, .content_oCxUd2, .content_oDjP9R, .content_pog62O, .content_q-l2Gj, .content_qIIk0K, .content_qZFuGA, .content_rfDq2B, .content_rmCN9_, .content_srJQZC, .content_tPzYCm, .content_tVJ6Al, .content_tqapBM, .content_uFkqU2, .content_vW8dhG, .content_vo2STs, .content_wH1nhw, .content_x1LvFB, .content_x3HD6i, .content_zS9TPG, .content_zgsiD2)::before,
-:is(.systemMessage_SY_P2T, .systemMessage__ymnqf) > :is(.content_-6JdM0, .content_44CjOo, .content_4aSOFi, .content_4dy_KE, .content_5TW5x6, .content_6FIOtX, .content_9-OcBK, .content_DGtEk4, .content_GNEh_C, .content_IM8diO, .content_IsyawZ, .content_J1Adu_, .content_J9WkLo, .content_Kou47m, .content_LDGylj, .content_Lb4UkJ, .content_MRjIbW, .content_MtE6ff, .content_Nb2C1J, .content_NedsCW, .content_NhnBvM, .content_RkOlfb, .content_TBNqol, .content_U6yR7S, .content_UDm8JL, .content_UGGrx1, .content_Wn95fS, .content_X0BdZm, .content_XFjmsP, .content_YUoOxm, .content_YuplL1, .content_ZIorr0, .content_ZVQtq6, .content_aW7QJp, .content_bLMKT5, .content_bbJCi7, .content_bkb4-7, .content_fzXO3p, .content_gm1x0B, .content_hm_rAU, .content_jgBSi6, .content_mwdTRW, .content_n-yNGx, .content_oCxUd2, .content_oDjP9R, .content_pog62O, .content_q-l2Gj, .content_qIIk0K, .content_qZFuGA, .content_rfDq2B, .content_rmCN9_, .content_srJQZC, .content_tPzYCm, .content_tVJ6Al, .content_tqapBM, .content_uFkqU2, .content_vW8dhG, .content_vo2STs, .content_wH1nhw, .content_x1LvFB, .content_x3HD6i, .content_zS9TPG, .content_zgsiD2)::before {
+:is(.message_4aSOFi, .message_N3Anbl, .message_SOY5H6, .message_SY_P2T, .message_aTnRjo, .message_n-yNGx) > :is(.container_-6JdM0, .container_0PLWhS, .container_0XT54_, .container_0v8Ae1, .container_1n_2Do, .container_3s6r26, .container_44CjOo, .container_4aSOFi, .container_4dy_KE, .container_5TW5x6, .container_6FIOtX, .container_6J1QX8, .container_73Jh6f, .container_7LZP3_, .container_86es0b, .container_9-OcBK, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_CJLDJI, .container_DGtEk4, .container_FgrH4y, .container_GDNGH2, .container_GNEh_C, .container_Gl6U0S, .container_GsRAr8, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_HvmPE_, .container_IEutSJ, .container_IM8diO, .container_IqWmhA, .container_IsyawZ, .container_J1Adu_, .container_J9WkLo, .container_Kou47m, .container_LDGylj, .container_Lb4UkJ, .container_MtE6ff, .container_N3Anbl, .container_NKPmfZ, .container_Nb2C1J, .container_NedsCW, .container_QSrt0b, .container_RkOlfb, .container_SOY5H6, .container_U6yR7S, .container_UDm8JL, .container_UGGrx1, .container_UcGqzv, .container_V7nUkK, .container_V8WkT_, .container_VXPAMp, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wn95fS, .container_Wo4EpK, .container_X0BdZm, .container_XFjmsP, .container_XH4OpX, .container_YUQhib, .container_YuplL1, .container_ZIorr0, .container_ZVQtq6, .container_aTnRjo, .container_aW7QJp, .container_bLMKT5, .container_bkb4-7, .container_cxf5TV, .container_eGA28Q, .container_ejC3ZL, .container_fCvIuH, .container_fzXO3p, .container_g6VwXp, .container_gm1x0B, .container_isqatr, .container_jgBSi6, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_mwdTRW, .container_nM9YUb, .container_oCxUd2, .container_oDjP9R, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_qIIk0K, .container_qZFuGA, .container_rLvdfN, .container_reDhww, .container_rfDq2B, .container_rh88Fa, .container_rmCN9_, .container_srJQZC, .container_tPzYCm, .container_tvVoIN, .container_uBE_E_, .container_uFkqU2, .container_vW8dhG, .container_vo2STs, .container_w6h4R2, .container_wH1nhw, .container_x1LvFB, .container_x3HD6i, .container_xs4xcr, .container_xsx8ic, .container_y4ZEM5, .container_yH_g_W, .container_ybUK7Z, .container_yoCgi_, .container_zS9TPG) > :is(.iconContainer_0v8Ae1, .iconContainer_1n_2Do, .iconContainer_3s6r26, .iconContainer_6J1QX8, .iconContainer_EkmWN_, .iconContainer_FgrH4y, .iconContainer_GsRAr8, .iconContainer_NhnBvM, .iconContainer_TNyK-N, .iconContainer_V7nUkK, .iconContainer_VXPAMp, .iconContainer_Wn95fS, .iconContainer_bLMKT5, .iconContainer_bbJCi7, .iconContainer_cxf5TV, .iconContainer_eGA28Q, .iconContainer_ejC3ZL, .iconContainer_fCvIuH, .iconContainer_hm_rAU, .iconContainer_isqatr, .iconContainer_lh6aTV, .iconContainer_n-yNGx, .iconContainer_q-l2Gj, .iconContainer_tVJ6Al, .iconContainer_tvVoIN, .iconContainer_v966Ys, .iconContainer_xs4xcr, .iconContainer_xsx8ic, .iconContainer_yH_g_W, .iconContainer_zgsiD2) ~ :is(.content_-6JdM0, .content_44CjOo, .content_4TfzT5, .content_4aSOFi, .content_4dy_KE, .content_5TW5x6, .content_6FIOtX, .content_9-OcBK, .content_DGtEk4, .content_GNEh_C, .content_IM8diO, .content_IsyawZ, .content_J1Adu_, .content_J9WkLo, .content_Kou47m, .content_LDGylj, .content_Lb4UkJ, .content_MRjIbW, .content_MtE6ff, .content_Nb2C1J, .content_NedsCW, .content_NhnBvM, .content_RkOlfb, .content_TBNqol, .content_U6yR7S, .content_UDm8JL, .content_UGGrx1, .content_Wn95fS, .content_X0BdZm, .content_XFjmsP, .content_YUoOxm, .content_YuplL1, .content_ZIorr0, .content_ZVQtq6, .content_aW7QJp, .content_bLMKT5, .content_bbJCi7, .content_bkb4-7, .content_fzXO3p, .content_gm1x0B, .content_hm_rAU, .content_jgBSi6, .content_mwdTRW, .content_n-yNGx, .content_oCxUd2, .content_oDjP9R, .content_pog62O, .content_q-l2Gj, .content_qIIk0K, .content_qZFuGA, .content_rfDq2B, .content_rmCN9_, .content_srJQZC, .content_tPzYCm, .content_tVJ6Al, .content_tqapBM, .content_uFkqU2, .content_vW8dhG, .content_vo2STs, .content_wH1nhw, .content_x1LvFB, .content_x3HD6i, .content_zS9TPG, .content_z_gUBg, .content_zgsiD2)::before,
+:is(.systemMessage_SY_P2T, .systemMessage__ymnqf) > :is(.content_-6JdM0, .content_44CjOo, .content_4TfzT5, .content_4aSOFi, .content_4dy_KE, .content_5TW5x6, .content_6FIOtX, .content_9-OcBK, .content_DGtEk4, .content_GNEh_C, .content_IM8diO, .content_IsyawZ, .content_J1Adu_, .content_J9WkLo, .content_Kou47m, .content_LDGylj, .content_Lb4UkJ, .content_MRjIbW, .content_MtE6ff, .content_Nb2C1J, .content_NedsCW, .content_NhnBvM, .content_RkOlfb, .content_TBNqol, .content_U6yR7S, .content_UDm8JL, .content_UGGrx1, .content_Wn95fS, .content_X0BdZm, .content_XFjmsP, .content_YUoOxm, .content_YuplL1, .content_ZIorr0, .content_ZVQtq6, .content_aW7QJp, .content_bLMKT5, .content_bbJCi7, .content_bkb4-7, .content_fzXO3p, .content_gm1x0B, .content_hm_rAU, .content_jgBSi6, .content_mwdTRW, .content_n-yNGx, .content_oCxUd2, .content_oDjP9R, .content_pog62O, .content_q-l2Gj, .content_qIIk0K, .content_qZFuGA, .content_rfDq2B, .content_rmCN9_, .content_srJQZC, .content_tPzYCm, .content_tVJ6Al, .content_tqapBM, .content_uFkqU2, .content_vW8dhG, .content_vo2STs, .content_wH1nhw, .content_x1LvFB, .content_x3HD6i, .content_zS9TPG, .content_z_gUBg, .content_zgsiD2)::before {
   content: "> SYSTEM:\00a0";
   color: #b0e0ff;
   font-family: var(--code-font);
 }
 
 /* == ACCOUNT PANEL == */
-.panels_pog62O > :is(.container_0PLWhS, .container_73Jh6f, .container_AFi54G, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_NKPmfZ, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_nM9YUb, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_w6h4R2, .container_y4ZEM5, .container_ybUK7Z) {
+.panels_pog62O > :is(.container_0PLWhS, .container_73Jh6f, .container_86es0b, .container_9U6LUN, .container_AFi54G, .container_BFMMcK, .container_CJLDJI, .container_GDNGH2, .container_Gl6U0S, .container_H5ozaj, .container_HCz34G, .container_HigqCD, .container_IEutSJ, .container_IqWmhA, .container_J1Adu_, .container_NKPmfZ, .container_QSrt0b, .container_UcGqzv, .container_V_VY9Q, .container_VhFsFg, .container_W6gbBa, .container_Wo4EpK, .container_XH4OpX, .container_YUQhib, .container_bLMKT5, .container_ejC3ZL, .container_g6VwXp, .container_kQORUk, .container_kRH1UI, .container_m-EqeQ, .container_nM9YUb, .container_oJAkDB, .container_or4Hj-, .container_pfDcF-, .container_pog62O, .container_rLvdfN, .container_reDhww, .container_rh88Fa, .container_w6h4R2, .container_y4ZEM5, .container_ybUK7Z) {
   background-color: rgba(8, 14, 22, 0.85) !important;
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
 }
 
-.panels_pog62O :is(.avatar_2i8Bfm, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_z_gUBg) rect[mask*="svg-mask-status-"] {
+.panels_pog62O :is(.avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) rect[mask*="svg-mask-status-"] {
   opacity: 1 !important;
   fill-opacity: 1 !important;
   stroke: #080e16;
@@ -1709,7 +1709,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   filter: none !important;
 }
 
-.panels_pog62O :is(.avatar_2i8Bfm, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_z_gUBg) {
+.panels_pog62O :is(.avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) {
   opacity: 1 !important;
   filter: none !important;
 }
@@ -1842,7 +1842,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 }
 
 /* == HOLLOW BUTTONS == */
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) {
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) {
   --mb-btn: #b0e0ff;
   background: transparent !important;
   box-shadow: inset 0 0 0 1px var(--mb-btn) !important;
@@ -1852,25 +1852,25 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   -webkit-text-fill-color: var(--mb-btn) !important;
 }
 
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_yoCgi_):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_yoCgi_).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorGreen_9OQtot, [class*="colorPositive_"], :is(.active_-PxvD_, .active_F7qvhY, .active_Ry5oWJ, .active_SUIihK, .active_UHZEi_, .active_hfM7yP, .active_oJAkDB)) { --mb-btn: var(--online-color); }
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Q02kKo, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Q02kKo, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorRed_9OQtot, :is(.colorDanger_M3qk4j, .colorDanger_Q02kKo), .critical-primary_F7qvhY) { --mb-btn: var(--danger-color); }
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorPrimary_9OQtot, .colorPrimary_iJqEWm) { --mb-btn: var(--muted-text); }
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorGreen_9OQtot, [class*="colorPositive_"], :is(.active_-PxvD_, .active_F7qvhY, .active_Ry5oWJ, .active_SUIihK, .active_SjG8Ug, .active_UHZEi_, .active_hfM7yP, .active_oJAkDB)) { --mb-btn: var(--online-color); }
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Q02kKo, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Q02kKo, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorRed_9OQtot, :is(.colorDanger_M3qk4j, .colorDanger_Q02kKo), .critical-primary_F7qvhY) { --mb-btn: var(--danger-color); }
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorPrimary_9OQtot, .colorPrimary_iJqEWm) { --mb-btn: var(--muted-text); }
 
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) > *,
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) > * > *,
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) > * > * > * {
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) > *,
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) > * > *,
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx) > * > * > * {
   color: inherit !important;
   -webkit-text-fill-color: inherit !important;
   background: transparent !important;
 }
 
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(:hover, :focus-visible):not(:disabled):not([aria-disabled="true"]) {
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(:hover, :focus-visible):not(:disabled):not([aria-disabled="true"]) {
   background: var(--mb-btn) !important;
   color: #1f2325 !important;
   -webkit-text-fill-color: #1f2325 !important;
 }
 
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(:disabled, [aria-disabled="true"]) {
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(:disabled, [aria-disabled="true"]) {
   opacity: 0.5;
 }
 
@@ -1962,7 +1962,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   backdrop-filter: none !important;
 }
 
-:is(.channelTextArea_2x8-Qn, .channelTextArea_SY_P2T, .channelTextArea_UU236g, .channelTextArea_owUmX8, .channelTextArea_z_gUBg):not(:is(.user-profile-popout, .user-profile-modal, .user-profile-modal-v2, .user-profile-sidebar) *):not(#mbx) :is(.scrollableContainer_2x8-Qn, .themedBackground_2x8-Qn, :is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1), :is(.textArea_2x8-Qn, .textArea_65838B, .textArea_LoqBEX, .textArea_PD9G0Y, .textArea_bGZ7Vb, .textArea_hg1IXG, .textArea_uI0xjn, .textArea_vyctKY), :is(.buttons_2x8-Qn, .buttons_SY_P2T, .buttons_g6VwXp), .attachWrapper_7TM4SO),
+:is(.channelTextArea_2x8-Qn, .channelTextArea_SY_P2T, .channelTextArea_UU236g, .channelTextArea_owUmX8, .channelTextArea_z_gUBg):not(:is(.user-profile-popout, .user-profile-modal, .user-profile-modal-v2, .user-profile-sidebar) *):not(#mbx) :is(.scrollableContainer_2x8-Qn, .themedBackground_2x8-Qn, :is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_rh88Fa), :is(.textArea_2x8-Qn, .textArea_65838B, .textArea_LoqBEX, .textArea_PD9G0Y, .textArea_bGZ7Vb, .textArea_hg1IXG, .textArea_uI0xjn, .textArea_vyctKY), :is(.buttons_2x8-Qn, .buttons_SY_P2T, .buttons_g6VwXp), .attachWrapper_7TM4SO),
 :is(.channelBottomBarArea_z_gUBg, form:is(.form_7un0DK, .form_CWLnwx, .form_LuOTYw, .form_UU236g, .form__jqGYN, .form_hg1IXG, .form_owUmX8, .form_z_gUBg)):not(#mbx)::before,
 :is(.channelBottomBarArea_z_gUBg, form:is(.form_7un0DK, .form_CWLnwx, .form_LuOTYw, .form_UU236g, .form__jqGYN, .form_hg1IXG, .form_owUmX8, .form_z_gUBg)):not(#mbx)::after {
   background: transparent !important;
@@ -1984,13 +1984,13 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   box-shadow: none !important;
 }
 
-.messagesPopoutWrap_6bgemo :is(.titleContainer_1TNd4r, .titleContainer_5RxyqA, .titleContainer_6bgemo, .titleContainer_7NrAL2, .titleContainer_BOxUgc, .titleContainer_PVs2Ok, .titleContainer_RGwqSL, .titleContainer_VNJAgF, .titleContainer_ZlNLGi, .titleContainer_gY4bnY, .titleContainer_owUmX8) :is(h1, h2, h3, :is(.subtitleContainer_z_gUBg, .subtitle_TNyK-N, .titleClickable_ybUK7Z, .titleContainer_6bgemo, .title_1hp6hz, .title_3zSH5d, .title_6bgemo, .title_LnjVAX, .title_TLgD1o, .title_ybUK7Z, .title_z_gUBg)) {
+.messagesPopoutWrap_6bgemo :is(.titleContainer_1TNd4r, .titleContainer_5RxyqA, .titleContainer_6bgemo, .titleContainer_7NrAL2, .titleContainer_BOxUgc, .titleContainer_PVs2Ok, .titleContainer_RGwqSL, .titleContainer_VNJAgF, .titleContainer_ZlNLGi, .titleContainer_gY4bnY, .titleContainer_owUmX8) :is(h1, h2, h3, :is(.subtitleContainer_z_gUBg, .subtitle_TNyK-N, .subtitle_rh88Fa, .titleClickable_ybUK7Z, .titleContainer_6bgemo, .titleName_rh88Fa, .titleWrapper_ybUK7Z, .title_1hp6hz, .title_3zSH5d, .title_6bgemo, .title_LnjVAX, .title_TLgD1o, .title_ybUK7Z, .title_z_gUBg)) {
   text-transform: uppercase;
   color: #b0e0ff !important;
   font-family: var(--code-font) !important;
 }
 
-.messagesPopoutWrap_6bgemo :is(.titleContainer_1TNd4r, .titleContainer_5RxyqA, .titleContainer_6bgemo, .titleContainer_7NrAL2, .titleContainer_BOxUgc, .titleContainer_PVs2Ok, .titleContainer_RGwqSL, .titleContainer_VNJAgF, .titleContainer_ZlNLGi, .titleContainer_gY4bnY, .titleContainer_owUmX8) :is(h1, h2, h3, :is(.subtitleContainer_z_gUBg, .subtitle_TNyK-N, .titleClickable_ybUK7Z, .titleContainer_6bgemo, .title_1hp6hz, .title_3zSH5d, .title_6bgemo, .title_LnjVAX, .title_TLgD1o, .title_ybUK7Z, .title_z_gUBg))::before {
+.messagesPopoutWrap_6bgemo :is(.titleContainer_1TNd4r, .titleContainer_5RxyqA, .titleContainer_6bgemo, .titleContainer_7NrAL2, .titleContainer_BOxUgc, .titleContainer_PVs2Ok, .titleContainer_RGwqSL, .titleContainer_VNJAgF, .titleContainer_ZlNLGi, .titleContainer_gY4bnY, .titleContainer_owUmX8) :is(h1, h2, h3, :is(.subtitleContainer_z_gUBg, .subtitle_TNyK-N, .subtitle_rh88Fa, .titleClickable_ybUK7Z, .titleContainer_6bgemo, .titleName_rh88Fa, .titleWrapper_ybUK7Z, .title_1hp6hz, .title_3zSH5d, .title_6bgemo, .title_LnjVAX, .title_TLgD1o, .title_ybUK7Z, .title_z_gUBg))::before {
   content: ">\00a0";
 }
 
@@ -2013,7 +2013,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   border-color: #b0e0ff !important;
 }
 
-.messagesPopoutWrap_6bgemo :is(:is(.actionButtons_6bgemo, .actionButtons_9U6LUN, .actionButtons_KcIo31, .actionButtons_Q2cxvN, .actionButtons_nJXYWe), :is(.buttonContainer_2i8Bfm, .buttonContainer_2x8-Qn, .buttonContainer_6bgemo)) {
+.messagesPopoutWrap_6bgemo :is(:is(.actionButtons_6bgemo, .actionButtons_9U6LUN, .actionButtons_KcIo31, .actionButtons_Q2cxvN, .actionButtons_nJXYWe), :is(.buttonContainer_2i8Bfm, .buttonContainer_2x8-Qn, .buttonContainer_6bgemo, .buttonContainer_s8hOwn)) {
   border-radius: 0 !important;
 }
 
@@ -2038,17 +2038,17 @@ rect[mask*="svg-mask-status-offline"]:not(#mbx):not(#mbx2) {
   opacity: 0.25 !important;
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i]))::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i]))::after {
   -webkit-mask: var(--mb-status-dots);
   mask: var(--mb-status-dots);
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i]))::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i]))::after {
   -webkit-mask: var(--mb-status-cut);
   mask: var(--mb-status-cut);
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#84858d" i], [fill="#80848e" i], [fill="#747f8d" i]))::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#84858d" i], [fill="#80848e" i], [fill="#747f8d" i]))::after {
   opacity: 0.25;
 }
 
@@ -2075,7 +2075,7 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
   mask: var(--mb-status-cuts) !important;
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i]))::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i]))::after {
   -webkit-mask: var(--mb-status-cuts);
   mask: var(--mb-status-cuts);
 }
@@ -2149,24 +2149,24 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
   backdrop-filter: var(--mb-blur) !important;
 }
 
-:is(nav:is(.guilds_f4otTL, .guilds_pog62O), .guilds_pog62O):not(#mbx) :is(:is(.scroller_5dqHTG, .scroller_nNq2Vb, .scroller_ysO7Gy), .tree_5dqHTG, [class*="itemsContainer_"]) {
+:is(nav:is(.guilds_f4otTL, .guilds_pog62O), .guilds_pog62O):not(#mbx) :is(:is(.scroller_5dqHTG, .scroller_8AE1Qq, .scroller_nNq2Vb, .scroller_ysO7Gy), .tree_5dqHTG, [class*="itemsContainer_"]) {
   background: transparent !important;
 }
 
 /* == NEW MESSAGES LINE == */
-:is(.divider_4TfzT5, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 {
+:is(.divider_4TfzT5, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 {
   --divider-color: #b0e0ff;
   border-top: 2px solid #b0e0ff !important;
   box-shadow: 0 -1px 6px rgba(176, 224, 255, 0.45);
 }
 
-:is(.divider_4TfzT5, .divider_5TW5x6, .divider_7un0DK, .divider_JG2DGL, .divider_Lh6jXA, .divider_ZaYWLb, .divider_ZzrVHV, .divider__jqGYN, .divider_aW7QJp, .divider_ja4B1_, .divider_nM9YUb, .divider_qZFuGA, .divider_vo2STs, .divider_x3HD6i).isUnread_4TfzT5 :is(.content_4TfzT5, .content_5TW5x6, .content_7un0DK, .content_J1Adu_, .content_JG2DGL, .content_Lh6jXA, .content_MRjIbW, .content_TBNqol, .content_YUoOxm, .content__jqGYN, .content_aW7QJp, .content_bLMKT5, .content_qZFuGA, .content_rmCN9_, .content_tqapBM, .content_vo2STs, .content_x3HD6i)::before,
-:is(.divider_4TfzT5, .divider_5TW5x6, .divider_7un0DK, .divider_JG2DGL, .divider_Lh6jXA, .divider_ZaYWLb, .divider_ZzrVHV, .divider__jqGYN, .divider_aW7QJp, .divider_ja4B1_, .divider_nM9YUb, .divider_qZFuGA, .divider_vo2STs, .divider_x3HD6i).isUnread_4TfzT5 :is(.content_4TfzT5, .content_5TW5x6, .content_7un0DK, .content_J1Adu_, .content_JG2DGL, .content_Lh6jXA, .content_MRjIbW, .content_TBNqol, .content_YUoOxm, .content__jqGYN, .content_aW7QJp, .content_bLMKT5, .content_qZFuGA, .content_rmCN9_, .content_tqapBM, .content_vo2STs, .content_x3HD6i)::after {
+:is(.divider_4TfzT5, .divider_5TW5x6, .divider_7un0DK, .divider_JG2DGL, .divider_Lh6jXA, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider__jqGYN, .divider_aW7QJp, .divider_ja4B1_, .divider_nM9YUb, .divider_qZFuGA, .divider_vo2STs, .divider_x3HD6i).isUnread_4TfzT5 :is(.content_4TfzT5, .content_5TW5x6, .content_7un0DK, .content_J1Adu_, .content_JG2DGL, .content_Lh6jXA, .content_MRjIbW, .content_TBNqol, .content_YUoOxm, .content__jqGYN, .content_aW7QJp, .content_bLMKT5, .content_pog62O, .content_qZFuGA, .content_rmCN9_, .content_tqapBM, .content_vo2STs, .content_x3HD6i, .content_z_gUBg)::before,
+:is(.divider_4TfzT5, .divider_5TW5x6, .divider_7un0DK, .divider_JG2DGL, .divider_Lh6jXA, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider__jqGYN, .divider_aW7QJp, .divider_ja4B1_, .divider_nM9YUb, .divider_qZFuGA, .divider_vo2STs, .divider_x3HD6i).isUnread_4TfzT5 :is(.content_4TfzT5, .content_5TW5x6, .content_7un0DK, .content_J1Adu_, .content_JG2DGL, .content_Lh6jXA, .content_MRjIbW, .content_TBNqol, .content_YUoOxm, .content__jqGYN, .content_aW7QJp, .content_bLMKT5, .content_pog62O, .content_qZFuGA, .content_rmCN9_, .content_tqapBM, .content_vo2STs, .content_x3HD6i, .content_z_gUBg)::after {
   height: 2px !important;
   background: #b0e0ff !important;
 }
 
-:is(.divider_4TfzT5, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 :is(.unreadPill_4TfzT5, .unreadPill_x01_g7, .unreadPill_zln_tS) {
+:is(.divider_4TfzT5, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 :is(.unreadPill_4TfzT5, .unreadPill_x01_g7, .unreadPill_zln_tS) {
   height: 16px !important;
   top: -9px !important;
   padding: 0 8px !important;
@@ -2177,16 +2177,16 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
   letter-spacing: 0.08em;
 }
 
-:is(.divider_4TfzT5, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 :is(.unreadPill_4TfzT5, .unreadPill_x01_g7, .unreadPill_zln_tS)::before {
+:is(.divider_4TfzT5, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 :is(.unreadPill_4TfzT5, .unreadPill_x01_g7, .unreadPill_zln_tS)::before {
   content: ">\00a0";
 }
 
-:is(.divider_4TfzT5, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 .unreadPillCap_4TfzT5 {
+:is(.divider_4TfzT5, .divider_SY_P2T, .divider_ZaYWLb, .divider_ZzrVHV, .divider_nM9YUb).isUnread_4TfzT5 .unreadPillCap_4TfzT5 {
   display: none !important;
 }
 
 /* == MESSAGE QUICK MENU == */
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) {
   background: rgba(8, 14, 22, 0.85) !important;
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
@@ -2195,38 +2195,38 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
   box-shadow: none !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx):hover {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx):hover {
   border-color: #b0e0ff !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_yoCgi_), [role="button"]) {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_), [role="button"]) {
   border-radius: 0 !important;
   color: #b0e0ff !important;
   background: transparent !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_yoCgi_), [role="button"]):is(:hover, .selected_Z0MHyc) {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_), [role="button"]):is(:hover, .selected_Z0MHyc) {
   background: rgba(176, 224, 255, 0.12) !important;
   box-shadow: inset 0 0 0 1px #b0e0ff !important;
   color: #d4efff !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_yoCgi_), [role="button"]):is(.dangerFooterContainer_LQmP0J, .danger_snX-u4, .dangerfooterContainer_LQmP0J, .dangerous_Z0MHyc) {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_), [role="button"]):is(.dangerFooterContainer_LQmP0J, .danger_snX-u4, .dangerfooterContainer_LQmP0J, .dangerous_Z0MHyc) {
   color: var(--danger-color) !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_yoCgi_), [role="button"]):is(.dangerFooterContainer_LQmP0J, .danger_snX-u4, .dangerfooterContainer_LQmP0J, .dangerous_Z0MHyc):hover {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_9n0AUP, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_Qi4I4L, .wrapper_RL7BaR, .wrapper_ST_Y69, .wrapper_TF1qYB, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_jsxF_b, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.button_Z0MHyc, :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_9n0AUP, .button_AMrbh3, .button_F7qvhY, .button_PqPbR_, .button_Qi4I4L, .button_RL7BaR, .button_ST_Y69, .button_TF1qYB, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_jsxF_b, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_), [role="button"]):is(.dangerFooterContainer_LQmP0J, .danger_snX-u4, .dangerfooterContainer_LQmP0J, .dangerous_Z0MHyc):hover {
   background: rgba(255, 176, 192, 0.12) !important;
   box-shadow: inset 0 0 0 1px var(--danger-color) !important;
   color: var(--danger-color) !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_o3hXTo, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.separator_2i8Bfm, .separator_6zZYhF, .separator_DpHsW6, .separator_Z0MHyc, .separator_o3hXTo) {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_o3hXTo, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) :is(.separator_2i8Bfm, .separator_6zZYhF, .separator_DpHsW6, .separator_Z0MHyc, .separator_o3hXTo) {
   background: var(--site-frame) !important;
   border-radius: 0 !important;
 }
 
-:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) img:is(.emojiTooltipText_V_VY9Q, .emoji_V_VY9Q) {
+:is(.wrapper_Z0MHyc, .popover_DpHsW6, .buttons_SY_P2T :is(.wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="group"]):not(#mbx) img:is(.emojiButtonNormal_SjG8Ug, .emojiButton_2x8-Qn, .emojiButton_SjG8Ug, .emojiTooltipText_V_VY9Q, .emoji_V_VY9Q) {
   border-radius: 0 !important;
 }
 
@@ -2400,25 +2400,25 @@ svg.thumb_9AraPt :is(rect, circle, path) {
   --mb-loser-red: #ff8a8a;
 }
 
-a[aria-label^="Account is blocked"] img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg),
-:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_gjsCOP, .inner_jn4e52, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.header_-9CJCW, .header_-sZhZn, .header_0FfRcL, .header_2i8Bfm, .header_6EKaag, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7KvOkT, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_PqimkX, .header_QssfB5, .header_SOY5H6, .header_S_xUx6, .header_Vs-TKU, .header_WSRqCO, .header_Wg0Hyy, .header_Xweo-z, .header_ZlNLGi, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iJBQYY, .header_iVWY3l, .header_iar92T, .header_jsxF_b, .header_kSdzCr, .header_lh6aTV, .header_o3hXTo, .header_oEq_gK, .header_oITdBA, .header_orXH-o, .header_pFm3w0, .header_srJQZC, .header_stq7kb, .header_vW8dhG, .header_vhuLMo, .header_w6h4R2, .header_zZJGmH), :is(.profileHeader_iar92T, .profileHeader_s3DB6Y)) :is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) img,
-.container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) > :is(.wrapper_-sZhZn, .wrapper_2i8Bfm, .wrapper_6EKaag, .wrapper_7KvOkT, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_PqimkX, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_Vs-TKU, .wrapper_WSRqCO, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dRG8iT, .wrapper_dfLAdA, .wrapper_gjsCOP, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_iJBQYY, .wrapper_jdr5pz, .wrapper_jn4e52, .wrapper_jsxF_b, .wrapper_kSdzCr, .wrapper_nL08_v, .wrapper_o3hXTo, .wrapper_oITdBA, .wrapper_vhuLMo, .wrapper_xpwejc, .wrapper_yOdhm_, .wrapper_zZJGmH) img,
-.expanded_cKojhe :is(.message_SOY5H6, .message_SY_P2T) :is(.contents_2i8Bfm, .contents_9OQtot, .contents_CXA5dw, .contents_oITdBA, .contents_qZv3Qq) > img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) {
+a[aria-label^="Account is blocked"] img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg),
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_gjsCOP, .inner_jn4e52, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.header_-9CJCW, .header_-sZhZn, .header_0FfRcL, .header_2i8Bfm, .header_6EKaag, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7KvOkT, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_PqimkX, .header_QssfB5, .header_SOY5H6, .header_S_xUx6, .header_Vs-TKU, .header_WSRqCO, .header_Wg0Hyy, .header_XH4OpX, .header_Xweo-z, .header_ZlNLGi, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iJBQYY, .header_iVWY3l, .header_iar92T, .header_jsxF_b, .header_kSdzCr, .header_lh6aTV, .header_o3hXTo, .header_oEq_gK, .header_oITdBA, .header_orXH-o, .header_pFm3w0, .header_srJQZC, .header_stq7kb, .header_vW8dhG, .header_vhuLMo, .header_w6h4R2, .header_zZJGmH), :is(.profileHeader_iar92T, .profileHeader_s3DB6Y)) :is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) img,
+.container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) > :is(.wrapper_-sZhZn, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_6EKaag, .wrapper_7KvOkT, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_PqimkX, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_Vs-TKU, .wrapper_WSRqCO, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dRG8iT, .wrapper_dfLAdA, .wrapper_gjsCOP, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_iJBQYY, .wrapper_jdr5pz, .wrapper_jn4e52, .wrapper_jsxF_b, .wrapper_kSdzCr, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_o3hXTo, .wrapper_oITdBA, .wrapper_vhuLMo, .wrapper_xpwejc, .wrapper_yOdhm_, .wrapper_zZJGmH) img,
+.expanded_cKojhe :is(.message_SOY5H6, .message_SY_P2T) :is(.contents_2i8Bfm, .contents_9OQtot, .contents_CXA5dw, .contents_oITdBA, .contents_qZv3Qq) > img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) {
   content: var(--mb-loser-face) !important;
   background: #080e16 !important;
   object-fit: cover !important;
 }
 
-a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_ZbIvmP, .name_d8EjQE, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet),
+a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_ZbIvmP, .name_d8EjQE, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet),
 .expanded_cKojhe :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_Bu4Al8, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG),
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .nickname_45OTue,
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .userTagUsername_C2XpHA,
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .nickname_45OTue,
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .userTagUsername_C2XpHA,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_JXWxLd, .description_VhFsFg, .description_ifta5m, .description_nitlyF, .description_rMw7KK, .description_w6h4R2, .description_zS9TPG) > h3,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_JXWxLd, .description_VhFsFg, .description_ifta5m, .description_nitlyF, .description_rMw7KK, .description_w6h4R2, .description_zS9TPG) strong {
   font-size: 0 !important;
 }
 
-a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_ZbIvmP, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet)::after,
+a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_ZbIvmP, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet)::after,
 .expanded_cKojhe :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG)::after,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_VhFsFg, .description_w6h4R2, .description_zS9TPG) strong::after {
   content: "LOSER";
@@ -2426,19 +2426,19 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   color: var(--mb-loser-red);
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .nickname_45OTue::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .nickname_45OTue::after {
   content: "LOSER";
   font-size: 1.25rem;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.displayName_C2XpHA, .displayName_uKEKOI),
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.displayName_C2XpHA, .displayName_uKEKOI),
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) .header_w6h4R2 {
   position: relative !important;
   visibility: hidden !important;
   overflow: visible !important;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.displayName_C2XpHA, .displayName_uKEKOI), .nickname_45OTue)::after,
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.displayName_C2XpHA, .displayName_uKEKOI), .nickname_45OTue)::after,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) .header_w6h4R2::after {
   content: "LOSER";
   position: absolute;
@@ -2452,7 +2452,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   animation: mbLoserFlicker 3s steps(1) infinite;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .nickname_45OTue::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .nickname_45OTue::after {
   position: static;
   font-size: 1.25rem;
 }
@@ -2464,7 +2464,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   96% { opacity: 0.5; }
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_JXWxLd, .body_NOlkhE, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .userTagUsername_C2XpHA::after,
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_JXWxLd, .body_NOlkhE, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .userTagUsername_C2XpHA::after,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_JXWxLd, .description_VhFsFg, .description_ifta5m, .description_nitlyF, .description_rMw7KK, .description_w6h4R2) > h3::after {
   content: "loser.exe";
   font-size: 0.875rem;
@@ -2474,7 +2474,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   font-size: 1.25rem;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_Xweo-z, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY) {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_Xweo-z, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY) {
   background: repeating-linear-gradient(-45deg, rgba(218, 62, 68, 0.55) 0 12px, #080e16 12px 24px) !important;
   background-size: 34px 34px !important;
   animation: mbLoserStripes 1.2s linear infinite;
@@ -2484,11 +2484,11 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   to { background-position: 34px 0; }
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.header_-9CJCW, .header_2i8Bfm, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_SOY5H6, .header_S_xUx6, .header_Xweo-z, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iVWY3l, .header_lh6aTV, .header_o3hXTo, .header_oITdBA, .header_orXH-o, .header_stq7kb, .header_w6h4R2), .profileHeaderBannerContainer_s3DB6Y) > :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):not(:is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY)) {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.header_-9CJCW, .header_2i8Bfm, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_SOY5H6, .header_S_xUx6, .header_XH4OpX, .header_Xweo-z, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iVWY3l, .header_lh6aTV, .header_o3hXTo, .header_oITdBA, .header_orXH-o, .header_stq7kb, .header_w6h4R2), .profileHeaderBannerContainer_s3DB6Y) > :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):not(:is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY)) {
   position: relative !important;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.header_-9CJCW, .header_2i8Bfm, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_SOY5H6, .header_S_xUx6, .header_Xweo-z, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iVWY3l, .header_lh6aTV, .header_o3hXTo, .header_oITdBA, .header_orXH-o, .header_stq7kb, .header_w6h4R2), .profileHeaderBannerContainer_s3DB6Y) > :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):not(:is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY))::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(:is(.header_-9CJCW, .header_2i8Bfm, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_SOY5H6, .header_S_xUx6, .header_XH4OpX, .header_Xweo-z, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iVWY3l, .header_lh6aTV, .header_o3hXTo, .header_oITdBA, .header_orXH-o, .header_stq7kb, .header_w6h4R2), .profileHeaderBannerContainer_s3DB6Y) > :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):not(:is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY))::after {
   content: "[ CERTIFIED LOSER ]";
   position: absolute;
   top: 0;
@@ -2505,31 +2505,31 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   pointer-events: none;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_Xweo-z, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .profileHeaderBannerContainer_s3DB6Y > :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):not(:is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY))::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_YynJNY, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_NOlkhE, .body_Xweo-z, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) .profileHeaderBannerContainer_s3DB6Y > :is(.banner_S_xUx6, .banner_Xweo-z, .banner_s9bWOi, .banner_vNEdYY):not(:is(.fill_-o-_S0, .fill_3lradj, .fill_TPSqXu, .fill_XGGknP, .fill_YdUSpd, .fill_YynJNY, .fill_d-Ihb0, .fill_kQPUsd, .fill_nQ1zr7, .fill_vNEdYY))::after {
   left: 150px;
   font-size: 18px;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_AaklCn, .body_KcIo31, .body_NOlkhE, .body_dvN-MP, .body_o3hXTo, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) section:is(.section_AaklCn, .section_KcIo31, .section_NcvRRg, .section_bnpVhc, .section_dvN-MP, .section_o3hXTo):first-of-type :is(h2, h3) {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_AaklCn, .body_KcIo31, .body_NOlkhE, .body_dvN-MP, .body_o3hXTo, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) section:is(.section_AaklCn, .section_KcIo31, .section_NcvRRg, .section_bnpVhc, .section_dvN-MP, .section_o3hXTo):first-of-type :is(h2, h3) {
   font-size: 0 !important;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_AaklCn, .body_KcIo31, .body_NOlkhE, .body_dvN-MP, .body_o3hXTo, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) section:is(.section_AaklCn, .section_KcIo31, .section_NcvRRg, .section_bnpVhc, .section_dvN-MP, .section_o3hXTo):first-of-type :is(h2, h3)::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_AaklCn, .body_KcIo31, .body_NOlkhE, .body_dvN-MP, .body_o3hXTo, .body_omcAqa, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) section:is(.section_AaklCn, .section_KcIo31, .section_NcvRRg, .section_bnpVhc, .section_dvN-MP, .section_o3hXTo):first-of-type :is(h2, h3)::after {
   content: "LOSING SINCE";
   font-size: 0.75rem;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_H1V6iT, .body_NOlkhE, .body_ZcyGej, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.empty_6X8yxV, .empty_7q_A1n, .empty_8AE1Qq, .empty_Bce46W, .empty_ZcyGej, .empty__NiTPC, .empty__ThwoA, .empty_ctJI0k, .empty_v0Hfhf) :is(.textContainer_7q_A1n, .textContainer_H1V6iT, .textContainer_rMw7KK) > * {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_H1V6iT, .body_NOlkhE, .body_ZcyGej, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.empty_6X8yxV, .empty_7q_A1n, .empty_8AE1Qq, .empty_Bce46W, .empty_ZcyGej, .empty__NiTPC, .empty__ThwoA, .empty_ctJI0k, .empty_v0Hfhf) :is(.textContainer_7q_A1n, .textContainer_BFMMcK, .textContainer_H1V6iT, .textContainer_rMw7KK) > * {
   font-size: 0 !important;
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_H1V6iT, .body_NOlkhE, .body_ZcyGej, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.empty_6X8yxV, .empty_7q_A1n, .empty_8AE1Qq, .empty_Bce46W, .empty_ZcyGej, .empty__NiTPC, .empty__ThwoA, .empty_ctJI0k, .empty_v0Hfhf) :is(.textContainer_7q_A1n, .textContainer_H1V6iT, .textContainer_rMw7KK) > h3::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_H1V6iT, .body_NOlkhE, .body_ZcyGej, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.empty_6X8yxV, .empty_7q_A1n, .empty_8AE1Qq, .empty_Bce46W, .empty_ZcyGej, .empty__NiTPC, .empty__ThwoA, .empty_ctJI0k, .empty_v0Hfhf) :is(.textContainer_7q_A1n, .textContainer_BFMMcK, .textContainer_H1V6iT, .textContainer_rMw7KK) > h3::after {
   content: "LOSER has no activity. Shocking.";
   font-size: 1rem;
   color: var(--mb-loser-red);
 }
 
-:is(:is(:is(.inner_2x8-Qn, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_H1V6iT, .body_NOlkhE, .body_ZcyGej, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.empty_6X8yxV, .empty_7q_A1n, .empty_8AE1Qq, .empty_Bce46W, .empty_ZcyGej, .empty__NiTPC, .empty__ThwoA, .empty_ctJI0k, .empty_v0Hfhf) :is(.textContainer_7q_A1n, .textContainer_H1V6iT, .textContainer_rMw7KK) > div::after {
+:is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_H1V6iT, .body_NOlkhE, .body_ZcyGej, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN)) :is(.empty_6X8yxV, .empty_7q_A1n, .empty_8AE1Qq, .empty_Bce46W, .empty_ZcyGej, .empty__NiTPC, .empty__ThwoA, .empty_ctJI0k, .empty_v0Hfhf) :is(.textContainer_7q_A1n, .textContainer_BFMMcK, .textContainer_H1V6iT, .textContainer_rMw7KK) > div::after {
   content: "> no wins found. try again never.";
   font: 0.875rem/1.5 var(--code-font);
 }
@@ -2540,7 +2540,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   color: rgba(90, 176, 255, 0.8);
 }
 
-.row_lh6aTV img:is(.avatar_2i8Bfm, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_z_gUBg) {
+.row_lh6aTV img:is(.avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) {
   content: var(--mb-loser-face) !important;
   background: #080e16 !important;
   object-fit: cover !important;
@@ -2597,9 +2597,9 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
 
 .avatar_YUoOxm,
 .avatar_YUoOxm img,
-:is(.voiceUser_YUoOxm, .voiceUser_ieJ4Sq) :is(:is(.avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_yoCgi_, .avatar_z_gUBg), img),
-:is(.tile_Jawyqy, .tile_uBE_E_) :is(:is(.avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_yoCgi_, .avatar_z_gUBg), :is(.avatarWrapper_7GJfGX, .avatarWrapper_Ag-7tW, .avatarWrapper_Nz5jY5, .avatarWrapper_SZIJT_, .avatarWrapper_Xweo-z, .avatarWrapper_cUhIMB, .avatarWrapper_vYyt7U), :is(.avatarStack_Ag-7tW, .avatarStack_XpIUHy), img:is(.avatarBorder_XpIUHy, .avatarContainer_YUoOxm, .avatarDecorationContainer_XpIUHy, .avatarDecoration_XpIUHy, .avatarLargeTilted_Nz5jY5, .avatarLarge_YUoOxm, .avatarSmall_YUoOxm, .avatarSpeakingOutline_ieJ4Sq, .avatarStack_Ag-7tW, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatarWrapper_Ag-7tW, .avatarWrapper_Nz5jY5, .avatarWrapper_SZIJT_, .avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_yoCgi_, .avatar_z_gUBg)),
-:is(.tile_Jawyqy, .tile_uBE_E_) :is(.avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_yoCgi_, .avatar_z_gUBg) img {
+:is(.voiceUser_YUoOxm, .voiceUser_ieJ4Sq) :is(:is(.avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_yoCgi_, .avatar_z_gUBg), img),
+:is(.tile_Jawyqy, .tile_uBE_E_) :is(:is(.avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_yoCgi_, .avatar_z_gUBg), :is(.avatarWrapper_7GJfGX, .avatarWrapper_Ag-7tW, .avatarWrapper_Nz5jY5, .avatarWrapper_SZIJT_, .avatarWrapper_Xweo-z, .avatarWrapper_cUhIMB, .avatarWrapper_vYyt7U), :is(.avatarStack_Ag-7tW, .avatarStack_XpIUHy), img:is(.avatarBorder_XpIUHy, .avatarContainer_YUoOxm, .avatarContainer_m-EqeQ, .avatarDecorationContainer_XpIUHy, .avatarDecoration_2i8Bfm, .avatarDecoration_XpIUHy, .avatarLargeTilted_Nz5jY5, .avatarLarge_YUoOxm, .avatarSmall_YUoOxm, .avatarSpeakingOutline_ieJ4Sq, .avatarStack_Ag-7tW, .avatarStack_XpIUHy, .avatarWithText_zln_tS, .avatarWrapper_Ag-7tW, .avatarWrapper_Nz5jY5, .avatarWrapper_SZIJT_, .avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_yoCgi_, .avatar_z_gUBg)),
+:is(.tile_Jawyqy, .tile_uBE_E_) :is(.avatar_2i8Bfm, .avatar_Ag-7tW, .avatar_J1Adu_, .avatar_Nz5jY5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_ieJ4Sq, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_yoCgi_, .avatar_z_gUBg) img {
   border-radius: 0 !important;
 }
 
@@ -2720,22 +2720,22 @@ span.item__o8_Xq[style*="height: 40px"] {
   display: none !important;
 }
 
-:is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg) :is(.text_U9Tvvz, .text_jPuNMC, .text_k8jyN7, .text_lh6aTV, .text_oJAkDB)::before {
+:is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg) :is(.text_BFMMcK, .text_U9Tvvz, .text_Ybsmt1, .text_jPuNMC, .text_k8jyN7, .text_lh6aTV, .text_oJAkDB)::before {
   content: "> ";
   color: #b0e0ff;
 }
 
-:is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg) :is(.text_U9Tvvz, .text_jPuNMC, .text_k8jyN7, .text_lh6aTV, .text_oJAkDB) {
+:is(.typing_SOY5H6, .typing_U9Tvvz, .typing_x1LvFB, .typing_z_gUBg) :is(.text_BFMMcK, .text_U9Tvvz, .text_Ybsmt1, .text_jPuNMC, .text_k8jyN7, .text_lh6aTV, .text_oJAkDB) {
   font-family: var(--code-font) !important;
   color: var(--muted-text) !important;
 }
 
-article[class*="embed"] {
+article:is(.embedMedia_XyW1ZT, .embedVideo_XyW1ZT, .embed_XyW1ZT) {
   border: 1px dashed rgba(176, 224, 255, 0.35) !important;
   background: rgba(8, 14, 22, 0.55) !important;
 }
 
-article[class*="embed"]::after {
+article:is(.embedMedia_XyW1ZT, .embedVideo_XyW1ZT, .embed_XyW1ZT)::after {
   content: "[ EMBED ]";
   position: absolute;
   top: 4px;
@@ -2775,6 +2775,11 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
 }
 
 /* == SOUNDBOARD HEADERS == */
+.sectionContainer_-SUGNi {
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
 .sectionHeader_-SUGNi {
   background: #080e16 !important;
   box-shadow: inset 0 0 0 1px rgba(176, 224, 255, 0.35) !important;
