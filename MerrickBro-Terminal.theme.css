@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.1.2
+ * @version 3.1.3
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.1.2";
+  --theme-version: "3.1.3";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -2572,6 +2572,18 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
 }
 
 .avatar_YUoOxm[style*="--status-speaking"]::before {
+  display: none !important;
+}
+
+.avatar_YUoOxm:not([style*="--status-speaking"]) {
+  box-shadow: none !important;
+  border-color: transparent !important;
+  outline: none !important;
+  animation: none !important;
+}
+
+.avatar_YUoOxm:not([style*="--status-speaking"])::before,
+.avatar_YUoOxm:not([style*="--status-speaking"])::after {
   display: none !important;
 }
 
