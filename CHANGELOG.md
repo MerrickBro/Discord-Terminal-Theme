@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1.0
+- Performance: about 1,170 loose class matches like `[class*="wrapper_"]` are now exact Discord class names. Loose matches made Discord recheck large parts of the page on every class change, which caused the scroll and hover lag.
+- Profile rules use the `user-profile-*` class names directly.
+
 ## 3.0.5
 - Performance: the background image now ships already grayscale and dimmed (`assets/background-gray.jpg`), so Discord no longer runs a live filter on it while you scroll.
 - The message bar no longer blurs the messages scrolling behind it.
