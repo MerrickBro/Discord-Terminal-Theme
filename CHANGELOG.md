@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.0
+- Call tiles are square and hollow, with the user's profile gradient as a thin frame and a soft inner glow.
+- Avatars on call tiles are square, fill 45% of the tile height and hide their decoration.
+
 ## 3.1.4
 - Performance: the server list uses a plain dark tint instead of a blur.
 - The unread `*` markers on servers and DMs no longer blink. Blinking repainted the server list several times a second.
