@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.0.1
+- The background image now lives in the repo (`assets/background.jpg`), so its link no longer expires.
+
 ## 3.0.0
 - Renamed to MerrickBro Terminal. The file is now `MerrickBro-Terminal.theme.css`.
 - Still built on ClearVision V7, which is credited in the header and README.

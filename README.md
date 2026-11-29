@@ -58,7 +58,7 @@ The settings at the top of the file control the main toggles:
 ## --== Notes ==--
 
 - The theme matches Discord's hashed class names. Discord updates can rename them, which breaks individual pieces until the theme is updated.
-- The default background image is a Discord attachment link, which can expire. Swap in your own image if the background goes blank.
+- The default background image loads from this repo's `assets` folder. Set `--background-image` to use your own.
 - Vencord may ask you to allow outside image hosts, such as the blocked-user GIF, the first time they load.
 
 ## --== Credits ==--
