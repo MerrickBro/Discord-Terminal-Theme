@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.2.4
+ * @version 3.2.5
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.2.4";
+  --theme-version: "3.2.5";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -345,7 +345,7 @@ svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .ma
 }
 
 :is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#45a366" i], [fill="#23a55a" i], [fill="#43b581" i])) { --mb-anim-status: var(--online-color); }
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i])) { --mb-anim-status: var(--idle-color); }
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i], [fill="#ffc04e" i])) { --mb-anim-status: var(--idle-color); }
 :is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#da3e44" i], [fill="#f23f43" i], [fill="#f04747" i])) { --mb-anim-status: var(--dnd-color); }
 :is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#593695" i], [fill="#9147ff" i])) { --mb-anim-status: var(--streaming-color); }
 
@@ -2036,7 +2036,7 @@ rect[mask*="svg-mask-status-offline"]:not(#mbx):not(#mbx2) {
   opacity: 0.25 !important;
 }
 
-:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i]))::after {
+:is(.wrapper_2i8Bfm, .wrapper_4cZzdX, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dcNks8, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_)[role="img"][style*="width: 32px"]:has(> svg:is(.mask_3s6r26, .mask_4I8LkS, .mask_4cZzdX, .mask_PlwcO5, .mask_WScet3, .mask_XpIUHy, .mask_dcNks8, .mask_jdr5pz) > g > svg > mask + rect:is([fill="#ca9654" i], [fill="#f0b232" i], [fill="#faa61a" i], [fill="#ffc04e" i]))::after {
   -webkit-mask: var(--mb-status-dots);
   mask: var(--mb-status-dots);
 }

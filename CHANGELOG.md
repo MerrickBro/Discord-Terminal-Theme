@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.2.5
+- Idle status bars show the idle color again. Discord changed its idle color to `#ffc04e`, so they had fallen back to grey.
+
 ## 3.2.4
 - Settings, Ignore & Block: LOSER only applies to the Blocked accounts list, not Ignored accounts.
 
