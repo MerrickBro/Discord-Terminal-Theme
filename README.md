@@ -65,7 +65,7 @@ The settings at the top of the file control the main toggles:
 
 ## --== Updating After a Discord Update ==--
 
-A red `[ THEME NEEDS UPDATE: ... ]` tag at the top of Discord means core classes were renamed. When a piece stops matching after Discord updates, refresh the class list and convert the theme again.
+When a piece stops matching after Discord updates, refresh the class list and convert the theme again.
 
 1. In Discord, open DevTools (Ctrl+Shift+I) and run this in the Console to copy every current class name:
    ```js

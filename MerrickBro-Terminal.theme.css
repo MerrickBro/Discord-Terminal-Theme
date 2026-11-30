@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.3.0
+ * @version 3.3.1
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.3.0";
+  --theme-version: "3.3.1";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -2398,14 +2398,14 @@ svg.thumb_9AraPt :is(rect, circle, path) {
 a[aria-label^="Account is blocked"] img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg),
 :is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_gjsCOP, .inner_jn4e52, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN > div:only-child), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN > div:only-child)) :is(:is(.header_-9CJCW, .header_-sZhZn, .header_0FfRcL, .header_2i8Bfm, .header_6EKaag, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7KvOkT, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_PqimkX, .header_QssfB5, .header_SOY5H6, .header_S_xUx6, .header_Vs-TKU, .header_WSRqCO, .header_Wg0Hyy, .header_XH4OpX, .header_Xweo-z, .header_ZlNLGi, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iJBQYY, .header_iVWY3l, .header_iar92T, .header_jsxF_b, .header_kSdzCr, .header_lh6aTV, .header_o3hXTo, .header_oEq_gK, .header_oITdBA, .header_orXH-o, .header_pFm3w0, .header_srJQZC, .header_stq7kb, .header_vW8dhG, .header_vhuLMo, .header_w6h4R2, .header_zZJGmH), :is(.profileHeader_iar92T, .profileHeader_s3DB6Y)) :is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) img,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) > :is(.wrapper_-sZhZn, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_6EKaag, .wrapper_7KvOkT, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_PqimkX, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_Vs-TKU, .wrapper_WSRqCO, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dRG8iT, .wrapper_dfLAdA, .wrapper_gjsCOP, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_iJBQYY, .wrapper_jdr5pz, .wrapper_jn4e52, .wrapper_jsxF_b, .wrapper_kSdzCr, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_o3hXTo, .wrapper_oITdBA, .wrapper_vhuLMo, .wrapper_xpwejc, .wrapper_yOdhm_, .wrapper_zZJGmH) img,
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_SOY5H6, .message_SY_P2T) :is(.contents_2i8Bfm, .contents_9OQtot, .contents_CXA5dw, .contents_oITdBA, .contents_qZv3Qq) > img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) {
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_SOY5H6, .message_SY_P2T) :is(.contents_2i8Bfm, .contents_9OQtot, .contents_CXA5dw, .contents_oITdBA, .contents_qZv3Qq) > img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) {
   content: var(--mb-loser-face) !important;
   background: #080e16 !important;
   object-fit: cover !important;
 }
 
 a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_ZbIvmP, .name_d8EjQE, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet),
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_Bu4Al8, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG),
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_Bu4Al8, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG),
 :is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN > div:only-child), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN > div:only-child)) .nickname_45OTue,
 :is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN > div:only-child), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN > div:only-child)) .userTagUsername_C2XpHA,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_JXWxLd, .description_VhFsFg, .description_ifta5m, .description_nitlyF, .description_rMw7KK, .description_w6h4R2, .description_zS9TPG) > h3,
@@ -2414,7 +2414,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
 }
 
 a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_ZbIvmP, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet)::after,
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG)::after,
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG)::after,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_VhFsFg, .description_w6h4R2, .description_zS9TPG) strong::after {
   content: "LOSER";
   font-size: 1rem;
@@ -2529,7 +2529,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   font: 0.875rem/1.5 var(--code-font);
 }
 
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_SOY5H6, .message_SY_P2T) :is(.messageContent_2i8Bfm, .messageContent_2qmWP0, .messageContent_SOY5H6, .messageContent_bbJCi7, .messageContent_d13feb, .messageContent_k0hQNw, .messageContent_w20Das, .messageContent_yRVHqK)::after {
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_SOY5H6, .message_SY_P2T) :is(.messageContent_2i8Bfm, .messageContent_2qmWP0, .messageContent_SOY5H6, .messageContent_bbJCi7, .messageContent_d13feb, .messageContent_k0hQNw, .messageContent_w20Das, .messageContent_yRVHqK)::after {
   content: " *sniff*";
   font-style: italic;
   color: rgba(90, 176, 255, 0.8);
@@ -3029,34 +3029,3 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
   color: #ffffff !important;
 }
 
-/* == THEME HEALTH == */
-html {
-  --mb-h-title: "";
-  --mb-h-servers: "";
-  --mb-h-channels: "";
-  --mb-h-panel: "";
-}
-
-html:not(:has(.leading_3zSH5d)) { --mb-h-title: " title-bar"; }
-html:not(:has(.wrapper_JJ-hgR)) { --mb-h-servers: " servers"; }
-html:not(:has(.sidebarList_pog62O)) { --mb-h-channels: " channels"; }
-html:not(:has(.panels_pog62O)) { --mb-h-panel: " user-panel"; }
-
-html:has([data-list-id="guildsnav"]):is(:not(:has(.leading_3zSH5d)), :not(:has(.wrapper_JJ-hgR)), :not(:has(.sidebarList_pog62O)), :not(:has(.panels_pog62O))) body::after {
-  content: "[ THEME NEEDS UPDATE:" var(--mb-h-title) var(--mb-h-servers) var(--mb-h-channels) var(--mb-h-panel) " ]";
-  display: block;
-  position: fixed;
-  inset: 4px auto auto 50%;
-  transform: translateX(-50%);
-  z-index: 100003;
-  opacity: 1;
-  visibility: visible;
-  animation: none;
-  white-space: nowrap;
-  padding: 2px 8px;
-  font: 12px/1.4 var(--code-font);
-  color: #ff8a8a;
-  background: rgba(8, 14, 22, 0.9);
-  box-shadow: inset 0 0 0 1px #ff8a8a;
-  pointer-events: none;
-}

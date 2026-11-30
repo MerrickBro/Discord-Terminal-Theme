@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.3.1
+- Performance: removed the theme health tag. Its page-wide `:has()` checks made every DOM change about 6x slower to restyle (199 ms vs 30 ms in a page-dump benchmark).
+- Blocked-message detection is back to the exact icon path only.
+
 ## 3.3.0
 - Channel list colors by type: text stays blue, voice and stage are amber, forums and media are lavender, announcements are pink, age-restricted channels are red, threads are dim lavender and category headers are mint.
 - Selected, unread, muted, connected and hovered channels keep their normal state colors.
