@@ -2993,11 +2993,15 @@ html:not(:has(.panels_pog62O)) { --mb-h-panel: " user-panel"; }
 
 html:has([data-list-id="guildsnav"]):is(:not(:has(.leading_3zSH5d)), :not(:has(.wrapper_JJ-hgR)), :not(:has(.sidebarList_pog62O)), :not(:has(.panels_pog62O))) body::after {
   content: "[ THEME NEEDS UPDATE:" var(--mb-h-title) var(--mb-h-servers) var(--mb-h-channels) var(--mb-h-panel) " ]";
+  display: block;
   position: fixed;
-  top: 4px;
-  left: 50%;
+  inset: 4px auto auto 50%;
   transform: translateX(-50%);
-  z-index: 10000;
+  z-index: 100003;
+  opacity: 1;
+  visibility: visible;
+  animation: none;
+  white-space: nowrap;
   padding: 2px 8px;
   font: 12px/1.4 var(--code-font);
   color: #ff8a8a;
