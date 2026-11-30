@@ -62,6 +62,24 @@ The settings at the top of the file control the main toggles:
 - The default background image loads from this repo's `assets` folder, already grayscale and dimmed so no live filter is needed. Set `--background-image` to use your own.
 - Vencord may ask you to allow outside image hosts, such as the blocked-user GIF, the first time they load.
 
+## --== Updating After a Discord Update ==--
+
+When a piece stops matching after Discord updates, refresh the class list and convert the theme again.
+
+1. In Discord, open DevTools (Ctrl+Shift+I) and run this in the Console to copy every current class name:
+   ```js
+   copy([...new Set([...document.styleSheets].flatMap(s=>{try{return [...s.cssRules].flatMap(r=>(r.selectorText||r.cssText||'').match(/[a-zA-Z][\w-]*_[\w-]{6}\b/g)||[])}catch(e){return []}}))].sort().join('\n'))
+   ```
+   Paste it into `classes.txt`.
+2. Optional, for better matches: run `copy(document.documentElement.outerHTML)` on the screens that broke and save each as an `.html` file.
+3. Convert:
+   ```
+   python3 tools/exact-classes.py MerrickBro-Terminal.theme.css out.theme.css --classes classes.txt --dom page.html
+   ```
+   It prints how many selectors were exact, converted or kept fuzzy.
+
+Keep `classes.txt` and page dumps out of the repo. They contain your own account data.
+
 ## --== Credits ==--
 
 - [ClearVision Team](https://github.com/ClearVision/ClearVision-v7) for the base theme.

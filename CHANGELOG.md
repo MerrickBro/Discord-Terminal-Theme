@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.2.6
+- Status bars also read Discord's status label (Online, Idle, Do Not Disturb, Streaming, Offline), so a future color change in Discord no longer turns them grey.
+- Added `tools/exact-classes.py`, which converts fuzzy class selectors to Discord's exact class names from a fresh class list.
+- README: steps for updating the theme after a Discord update.
+
 ## 3.2.5
 - Idle status bars show the idle color again. Discord changed its idle color to `#ffc04e`, so they had fallen back to grey.
 
