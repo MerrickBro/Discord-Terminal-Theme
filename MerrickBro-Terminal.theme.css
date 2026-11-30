@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.2.3
+ * @version 3.2.4
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.2.3";
+  --theme-version: "3.2.4";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -2538,24 +2538,24 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   color: rgba(90, 176, 255, 0.8);
 }
 
-.row_lh6aTV img:is(.avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) {
+[data-nav-anchor-key="blocked_users"] .row_lh6aTV img:is(.avatar_2i8Bfm, .avatar_J1Adu_, .avatar_TBNqol, .avatar_WRLIGC, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_m-EqeQ, .avatar_z_gUBg) {
   content: var(--mb-loser-face) !important;
   background: #080e16 !important;
   object-fit: cover !important;
 }
 
-.row_lh6aTV .text_lh6aTV > div {
+[data-nav-anchor-key="blocked_users"] .row_lh6aTV .text_lh6aTV > div {
   font-size: 0 !important;
 }
 
-.row_lh6aTV .text_lh6aTV > div:first-child::after {
+[data-nav-anchor-key="blocked_users"] .row_lh6aTV .text_lh6aTV > div:first-child::after {
   content: "LOSER";
   font-size: 1rem;
   color: var(--mb-loser-red);
   text-shadow: 0 0 8px rgba(218, 62, 68, 0.8);
 }
 
-.row_lh6aTV .text_lh6aTV > div:last-child::after {
+[data-nav-anchor-key="blocked_users"] .row_lh6aTV .text_lh6aTV > div:last-child::after {
   content: "loser.exe";
   font-size: 0.875rem;
 }

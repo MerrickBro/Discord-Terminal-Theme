@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.2.4
+- Settings, Ignore & Block: LOSER only applies to the Blocked accounts list, not Ignored accounts.
+
 ## 3.2.3
 - LOSER only applies to blocked users. Ignored users keep their real name and profile.
 - Profiles check for the plain "You blocked them" banner, which has no Unignore link. Collapsed messages check for the blocked icon instead of the ignored one.
