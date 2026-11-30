@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.7
+- Code blocks show their `[ CODE ]` / language header and `$ ` prompt again. Discord now wraps code in an extra container, which also left an empty gap above the text. The copy button sits in the header bar.
+- Theme health: if Discord renames the title bar, server list, channel list or user panel classes, a red `[ THEME NEEDS UPDATE: ... ]` tag appears at the top naming what broke.
+- Blocked-message detection also accepts a single-path blocked icon, so a redrawn icon still triggers LOSER. Ignored users (multi-path eye icon) stay excluded.
+- Removed the last fuzzy class selectors from the server list, voice and folder rules. Dead rules for classes Discord no longer ships were dropped, and the voice "speaking" prompt now uses `usernameSpeaking`.
+
 ## 3.2.6
 - Status bars also read Discord's status label (Online, Idle, Do Not Disturb, Streaming, Offline), so a future color change in Discord no longer turns them grey.
 - Added `tools/exact-classes.py`, which converts fuzzy class selectors to Discord's exact class names from a fresh class list.

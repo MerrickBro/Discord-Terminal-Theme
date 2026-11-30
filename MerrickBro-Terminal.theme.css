@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.2.6
+ * @version 3.2.7
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.2.6";
+  --theme-version: "3.2.7";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -153,17 +153,13 @@ textarea,
 }
 
 /* == SQUARE SERVER LIST == */
-div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) svg > mask,
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] svg > mask {
+div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) svg > mask {
   display: none !important;
 }
 
 div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) svg foreignObject,
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] svg foreignObject,
 div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) :is(.wrapperCommon_yOdhm_, .wrapperVisible_jdr5pz, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_),
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.wrapperCommon_yOdhm_, .wrapperVisible_jdr5pz, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_jdr5pz, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_xpwejc, .wrapper_yOdhm_),
 div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) :is(.iconActiveSmol_qqAqr1, .iconBackgroundTierNone_4iua5s, .iconBadge_lMvXrQ, .iconBadge_rwEpIL, .iconBase_Wx6SnQ, .iconContainer_TNyK-N, .iconContainer_bLMKT5, .iconContainer_ejC3ZL, .iconContainer_lh6aTV, .iconContainer_v966Ys, .iconForeground_g6VwXp, .iconInactive_qqAqr1, .iconItem_Wx6SnQ, .iconLayout_v966Ys, .iconLive_Wx6SnQ, .iconNoChannelInfo_Wx6SnQ, .iconSizeMini_qqAqr1, .iconSizeSmol_qqAqr1, .iconSize_bLMKT5, .iconTierNone_4iua5s, .iconVisibility_Wx6SnQ, .iconVisibility_yOdhm_, .iconWithChannelInfo_Wx6SnQ, .iconWrapper_8_fPij, .iconWrapper_ybUK7Z, .icon_5GqXgh, .icon_DpHsW6, .icon_F7qvhY, .icon_HigqCD, .icon_Iy0c7A, .icon_JJ-hgR, .icon_MRjIbW, .icon_TLgD1o, .icon_TNyK-N, .icon_bLMKT5, .icon_i16Ad0, .icon_l-3BKx, .icon_lMvXrQ, .icon_qqAqr1, .icon_v966Ys, .icon_yOdhm_, .icon_ybUK7Z, .iconsContainer_zln_tS, .icons_TLgD1o),
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.iconActiveSmol_qqAqr1, .iconBackgroundTierNone_4iua5s, .iconBadge_lMvXrQ, .iconBadge_rwEpIL, .iconBase_Wx6SnQ, .iconContainer_TNyK-N, .iconContainer_bLMKT5, .iconContainer_ejC3ZL, .iconContainer_lh6aTV, .iconContainer_v966Ys, .iconForeground_g6VwXp, .iconInactive_qqAqr1, .iconItem_Wx6SnQ, .iconLayout_v966Ys, .iconLive_Wx6SnQ, .iconNoChannelInfo_Wx6SnQ, .iconSizeMini_qqAqr1, .iconSizeSmol_qqAqr1, .iconSize_bLMKT5, .iconTierNone_4iua5s, .iconVisibility_Wx6SnQ, .iconVisibility_yOdhm_, .iconWithChannelInfo_Wx6SnQ, .iconWrapper_8_fPij, .iconWrapper_ybUK7Z, .icon_5GqXgh, .icon_DpHsW6, .icon_F7qvhY, .icon_HigqCD, .icon_Iy0c7A, .icon_JJ-hgR, .icon_MRjIbW, .icon_TLgD1o, .icon_TNyK-N, .icon_bLMKT5, .icon_i16Ad0, .icon_l-3BKx, .icon_lMvXrQ, .icon_qqAqr1, .icon_v966Ys, .icon_yOdhm_, .icon_ybUK7Z, .iconsContainer_zln_tS, .icons_TLgD1o),
 :is(.folderPreviewGuildIconError_RTMSuZ, .folderPreviewGuildIcon_RTMSuZ) {
   border-radius: 0 !important;
   mask: none !important;
@@ -171,7 +167,6 @@ div[class^="stack"][aria-label="Servers"] [class^="listItem"] :is(.iconActiveSmo
 }
 
 div[data-list-id="guildsnav"] :is(.listItemContents_4Y31So, .listItemWrapper_tQErD4, .listItem_rwEpIL) img,
-div[class^="stack"][aria-label="Servers"] [class^="listItem"] img,
 :is(.folderPreviewGuildIconError_RTMSuZ, .folderPreviewGuildIcon_RTMSuZ) img {
   border-radius: 0 !important;
 }
@@ -537,7 +532,7 @@ input {
   50% { opacity: 0; }
 }
 
-:is(.interactive_7NOr2f, .interactive_ERB-Vv, .interactive_PqimkX, .interactive_ieJ4Sq, .interactive_kSdzCr, .interactive_nl_k3a, .interactive_uihtQs, .interactive_zln_tS):hover :is([class^="name_"], :is(.name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_yOdhm_)) > :first-child:not(.overflowTooltip_zln_tS)::after,
+:is(.interactive_7NOr2f, .interactive_ERB-Vv, .interactive_PqimkX, .interactive_ieJ4Sq, .interactive_kSdzCr, .interactive_nl_k3a, .interactive_uihtQs, .interactive_zln_tS):hover :is(:is(.name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_yOdhm_)) > :first-child:not(.overflowTooltip_zln_tS)::after,
 :is(.interactive_7NOr2f, .interactive_ERB-Vv, .interactive_PqimkX, .interactive_ieJ4Sq, .interactive_kSdzCr, .interactive_nl_k3a, .interactive_uihtQs, .interactive_zln_tS):hover .overflowTooltip_zln_tS::after {
   content: "_";
   margin: 0 6px 0 0;
@@ -674,7 +669,7 @@ html::before {
   box-shadow: none !important;
 }
 
-.markup_ku1OHH pre > code::after {
+.markup_ku1OHH pre code::after {
   content: "[ CODE ]";
   position: absolute;
   top: 0;
@@ -687,32 +682,32 @@ html::before {
   border-bottom: 1px dashed rgba(176, 224, 255, 0.35);
 }
 
-.markup_ku1OHH pre > code.js::after, .markup_ku1OHH pre > code.javascript::after, .markup_ku1OHH pre > code.jsx::after { content: "[ JS ]"; }
-.markup_ku1OHH pre > code.ts::after, .markup_ku1OHH pre > code.typescript::after, .markup_ku1OHH pre > code.tsx::after { content: "[ TS ]"; }
-.markup_ku1OHH pre > code.py::after, .markup_ku1OHH pre > code.python::after { content: "[ PY ]"; }
-.markup_ku1OHH pre > code.lua::after, .markup_ku1OHH pre > code.luau::after { content: "[ LUA ]"; }
-.markup_ku1OHH pre > code.css::after, .markup_ku1OHH pre > code.scss::after, .markup_ku1OHH pre > code.less::after { content: "[ CSS ]"; }
-.markup_ku1OHH pre > code.html::after, .markup_ku1OHH pre > code.xml::after, .markup_ku1OHH pre > code.svg::after { content: "[ HTML ]"; }
-.markup_ku1OHH pre > code.json::after { content: "[ JSON ]"; }
-.markup_ku1OHH pre > code.sh::after, .markup_ku1OHH pre > code.bash::after, .markup_ku1OHH pre > code.shell::after, .markup_ku1OHH pre > code.zsh::after, .markup_ku1OHH pre > code.console::after { content: "[ SH ]"; }
-.markup_ku1OHH pre > code.ps1::after, .markup_ku1OHH pre > code.powershell::after { content: "[ PS ]"; }
-.markup_ku1OHH pre > code.c::after, .markup_ku1OHH pre > code.h::after { content: "[ C ]"; }
-.markup_ku1OHH pre > code.cpp::after, .markup_ku1OHH pre > code.cc::after, .markup_ku1OHH pre > code.cxx::after, .markup_ku1OHH pre > code.hpp::after { content: "[ C++ ]"; }
-.markup_ku1OHH pre > code.cs::after, .markup_ku1OHH pre > code.csharp::after { content: "[ C# ]"; }
-.markup_ku1OHH pre > code.java::after { content: "[ JAVA ]"; }
-.markup_ku1OHH pre > code.kt::after, .markup_ku1OHH pre > code.kotlin::after { content: "[ KT ]"; }
-.markup_ku1OHH pre > code.rs::after, .markup_ku1OHH pre > code.rust::after { content: "[ RUST ]"; }
-.markup_ku1OHH pre > code.go::after, .markup_ku1OHH pre > code.golang::after { content: "[ GO ]"; }
-.markup_ku1OHH pre > code.sql::after { content: "[ SQL ]"; }
-.markup_ku1OHH pre > code.md::after, .markup_ku1OHH pre > code.markdown::after { content: "[ MD ]"; }
-.markup_ku1OHH pre > code.yml::after, .markup_ku1OHH pre > code.yaml::after { content: "[ YAML ]"; }
-.markup_ku1OHH pre > code.toml::after { content: "[ TOML ]"; }
-.markup_ku1OHH pre > code.ini::after { content: "[ INI ]"; }
-.markup_ku1OHH pre > code.diff::after, .markup_ku1OHH pre > code.patch::after { content: "[ DIFF ]"; }
-.markup_ku1OHH pre > code.ansi::after { content: "[ ANSI ]"; }
-.markup_ku1OHH pre > code.php::after { content: "[ PHP ]"; }
-.markup_ku1OHH pre > code.rb::after, .markup_ku1OHH pre > code.ruby::after { content: "[ RB ]"; }
-.markup_ku1OHH pre > code.swift::after { content: "[ SWIFT ]"; }
+.markup_ku1OHH pre code.js::after, .markup_ku1OHH pre code.javascript::after, .markup_ku1OHH pre code.jsx::after { content: "[ JS ]"; }
+.markup_ku1OHH pre code.ts::after, .markup_ku1OHH pre code.typescript::after, .markup_ku1OHH pre code.tsx::after { content: "[ TS ]"; }
+.markup_ku1OHH pre code.py::after, .markup_ku1OHH pre code.python::after { content: "[ PY ]"; }
+.markup_ku1OHH pre code.lua::after, .markup_ku1OHH pre code.luau::after { content: "[ LUA ]"; }
+.markup_ku1OHH pre code.css::after, .markup_ku1OHH pre code.scss::after, .markup_ku1OHH pre code.less::after { content: "[ CSS ]"; }
+.markup_ku1OHH pre code.html::after, .markup_ku1OHH pre code.xml::after, .markup_ku1OHH pre code.svg::after { content: "[ HTML ]"; }
+.markup_ku1OHH pre code.json::after { content: "[ JSON ]"; }
+.markup_ku1OHH pre code.sh::after, .markup_ku1OHH pre code.bash::after, .markup_ku1OHH pre code.shell::after, .markup_ku1OHH pre code.zsh::after, .markup_ku1OHH pre code.console::after { content: "[ SH ]"; }
+.markup_ku1OHH pre code.ps1::after, .markup_ku1OHH pre code.powershell::after { content: "[ PS ]"; }
+.markup_ku1OHH pre code.c::after, .markup_ku1OHH pre code.h::after { content: "[ C ]"; }
+.markup_ku1OHH pre code.cpp::after, .markup_ku1OHH pre code.cc::after, .markup_ku1OHH pre code.cxx::after, .markup_ku1OHH pre code.hpp::after { content: "[ C++ ]"; }
+.markup_ku1OHH pre code.cs::after, .markup_ku1OHH pre code.csharp::after { content: "[ C# ]"; }
+.markup_ku1OHH pre code.java::after { content: "[ JAVA ]"; }
+.markup_ku1OHH pre code.kt::after, .markup_ku1OHH pre code.kotlin::after { content: "[ KT ]"; }
+.markup_ku1OHH pre code.rs::after, .markup_ku1OHH pre code.rust::after { content: "[ RUST ]"; }
+.markup_ku1OHH pre code.go::after, .markup_ku1OHH pre code.golang::after { content: "[ GO ]"; }
+.markup_ku1OHH pre code.sql::after { content: "[ SQL ]"; }
+.markup_ku1OHH pre code.md::after, .markup_ku1OHH pre code.markdown::after { content: "[ MD ]"; }
+.markup_ku1OHH pre code.yml::after, .markup_ku1OHH pre code.yaml::after { content: "[ YAML ]"; }
+.markup_ku1OHH pre code.toml::after { content: "[ TOML ]"; }
+.markup_ku1OHH pre code.ini::after { content: "[ INI ]"; }
+.markup_ku1OHH pre code.diff::after, .markup_ku1OHH pre code.patch::after { content: "[ DIFF ]"; }
+.markup_ku1OHH pre code.ansi::after { content: "[ ANSI ]"; }
+.markup_ku1OHH pre code.php::after { content: "[ PHP ]"; }
+.markup_ku1OHH pre code.rb::after, .markup_ku1OHH pre code.ruby::after { content: "[ RB ]"; }
+.markup_ku1OHH pre code.swift::after { content: "[ SWIFT ]"; }
 
 .markup_ku1OHH pre :is(code, div, [class*="shiki"], :is(.codeContainer_ku1OHH, .incodeContainer_-o-_S0)) {
   width: auto !important;
@@ -728,7 +723,18 @@ html::before {
   display: block !important;
 }
 
-.markup_ku1OHH pre > code::before {
+.markup_ku1OHH pre .codeContainer_ku1OHH {
+  position: static !important;
+}
+
+.markup_ku1OHH pre .codeActions_ku1OHH {
+  position: absolute !important;
+  top: 2px !important;
+  right: 4px !important;
+  z-index: 1;
+}
+
+.markup_ku1OHH pre code::before {
   content: "$ ";
   color: var(--site-highlight);
 }
@@ -1301,11 +1307,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
 }
 
 /* == MORE TERMINAL == */
-[class*="avatarSpeaking_"] {
-  box-shadow: inset 0 0 0 2px #b0e0ff, 0 0 0 2px #b0e0ff !important;
-}
-
-:is(.voiceUser_YUoOxm, .voiceUser_ieJ4Sq):has([class*="avatarSpeaking_"]) .usernameFont_YUoOxm::before {
+:is(.usernameSpeaking_YUoOxm .usernameFont_YUoOxm, .usernameFont_YUoOxm.usernameSpeaking_YUoOxm)::before {
   content: ">\00a0";
   color: #b0e0ff;
   animation: mbBlink 0.8s steps(1, end) infinite;
@@ -1406,16 +1408,6 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   border: 1px solid var(--site-frame) !important;
   border-radius: 0 !important;
   color: var(--site-highlight) !important;
-}
-
-[class*="expandedFolderBackground_"] {
-  border-radius: 0 !important;
-  background:
-    linear-gradient(to right, #b0e0ff 75%, transparent 25%) top / 10px 1px repeat-x,
-    linear-gradient(to right, #b0e0ff 75%, transparent 25%) bottom / 10px 1px repeat-x,
-    linear-gradient(to bottom, #b0e0ff 75%, transparent 25%) left / 1px 10px repeat-y,
-    linear-gradient(to bottom, #b0e0ff 75%, transparent 25%) right / 1px 10px repeat-y,
-    rgba(8, 14, 22, 0.6) !important;
 }
 
 .searchResultsWrap_QHVbp3 :is(.searchHeader_DAJqRF, .searchHeader_JVBo8P, .searchHeader_RRDnyC, .searchHeader_rfDq2B) {
@@ -1855,7 +1847,7 @@ span.item__o8_Xq[style*="height: 8px"]::after {
   -webkit-text-fill-color: var(--mb-btn) !important;
 }
 
-:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorGreen_9OQtot, [class*="colorPositive_"], :is(.active_-PxvD_, .active_F7qvhY, .active_Ry5oWJ, .active_SUIihK, .active_SjG8Ug, .active_UHZEi_, .active_hfM7yP, .active_oJAkDB)) { --mb-btn: var(--online-color); }
+:is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_PqPbR_, .button_Ry5oWJ, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn, .button_yoCgi_).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorGreen_9OQtot, :is(.active_-PxvD_, .active_F7qvhY, .active_Ry5oWJ, .active_SUIihK, .active_SjG8Ug, .active_UHZEi_, .active_hfM7yP, .active_oJAkDB)) { --mb-btn: var(--online-color); }
 :is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Q02kKo, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Q02kKo, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorRed_9OQtot, :is(.colorDanger_M3qk4j, .colorDanger_Q02kKo), .critical-primary_F7qvhY) { --mb-btn: var(--danger-color); }
 :is(:is(.lookFilled_9OQtot, .lookFilled_uFkqU2), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn):is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo), :is(.button_2x8-Qn, .button_9OQtot, .button_9U6LUN, .button_AMrbh3, .button_C9-Bm6, .button_F7qvhY, .button_Y-8oZW, .button_Z0MHyc, .button_hfM7yP, .button_nJgowo, .button_nS9Yqn, .button_s8hOwn).critical-primary_F7qvhY):not(.lookBlank_9OQtot):not(.lookLink_9OQtot):not(#mbx):is(.colorPrimary_9OQtot, .colorPrimary_iJqEWm) { --mb-btn: var(--muted-text); }
 
@@ -2152,7 +2144,7 @@ rect[mask*="svg-mask-status-streaming"]:not(#mbx) {
   backdrop-filter: none !important;
 }
 
-:is(nav:is(.guilds_f4otTL, .guilds_pog62O), .guilds_pog62O):not(#mbx) :is(:is(.scroller_5dqHTG, .scroller_8AE1Qq, .scroller_nNq2Vb, .scroller_ysO7Gy), .tree_5dqHTG, [class*="itemsContainer_"]) {
+:is(nav:is(.guilds_f4otTL, .guilds_pog62O), .guilds_pog62O):not(#mbx) :is(:is(.scroller_5dqHTG, .scroller_8AE1Qq, .scroller_nNq2Vb, .scroller_ysO7Gy), .tree_5dqHTG) {
   background: transparent !important;
 }
 
@@ -2406,14 +2398,14 @@ svg.thumb_9AraPt :is(rect, circle, path) {
 a[aria-label^="Account is blocked"] img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg),
 :is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_gjsCOP, .inner_jn4e52, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_-9CJCW, .body_6bgemo, .body_72PQI1, .body_7LZP3_, .body_7kecEM, .body_A7qlid, .body_Bu4Al8, .body_E4U_PW, .body_N-Y7ZJ, .body_NOlkhE, .body_SOY5H6, .body_Xweo-z, .body_aW7QJp, .body_dfLAdA, .body_dvN-MP, .body_iVWY3l, .body_o3hXTo, .body_omcAqa, .body_orXH-o, .body_stq7kb, .body_vjD50_) > .container_rLvdfN > div:only-child), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN > div:only-child)) :is(:is(.header_-9CJCW, .header_-sZhZn, .header_0FfRcL, .header_2i8Bfm, .header_6EKaag, .header_6bgemo, .header_6zZYhF, .header_72PQI1, .header_7KvOkT, .header_7kecEM, .header_Bu4Al8, .header_E4U_PW, .header_EMttMj, .header_EkmWN_, .header_FGibn_, .header_N-Y7ZJ, .header_NOlkhE, .header_NcvRRg, .header_PqimkX, .header_QssfB5, .header_SOY5H6, .header_S_xUx6, .header_Vs-TKU, .header_WSRqCO, .header_Wg0Hyy, .header_XH4OpX, .header_Xweo-z, .header_ZlNLGi, .header_aW7QJp, .header_dfLAdA, .header_dvN-MP, .header_iJBQYY, .header_iVWY3l, .header_iar92T, .header_jsxF_b, .header_kSdzCr, .header_lh6aTV, .header_o3hXTo, .header_oEq_gK, .header_oITdBA, .header_orXH-o, .header_pFm3w0, .header_srJQZC, .header_stq7kb, .header_vW8dhG, .header_vhuLMo, .header_w6h4R2, .header_zZJGmH), :is(.profileHeader_iar92T, .profileHeader_s3DB6Y)) :is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) img,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) > :is(.wrapper_-sZhZn, .wrapper_2i8Bfm, .wrapper_5dqHTG, .wrapper_6EKaag, .wrapper_7KvOkT, .wrapper_9U6LUN, .wrapper_JJ-hgR, .wrapper_NDaLCQ, .wrapper_PqimkX, .wrapper_TNyK-N, .wrapper_UcGqzv, .wrapper_VCaaii, .wrapper_Vs-TKU, .wrapper_WSRqCO, .wrapper_XpIUHy, .wrapper_Z0MHyc, .wrapper__o8_Xq, .wrapper_dRG8iT, .wrapper_dfLAdA, .wrapper_gjsCOP, .wrapper_hjotnx, .wrapper_hqZPsU, .wrapper_iJBQYY, .wrapper_jdr5pz, .wrapper_jn4e52, .wrapper_jsxF_b, .wrapper_kSdzCr, .wrapper_nL08_v, .wrapper_ncMHEz, .wrapper_o3hXTo, .wrapper_oITdBA, .wrapper_vhuLMo, .wrapper_xpwejc, .wrapper_yOdhm_, .wrapper_zZJGmH) img,
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_SOY5H6, .message_SY_P2T) :is(.contents_2i8Bfm, .contents_9OQtot, .contents_CXA5dw, .contents_oITdBA, .contents_qZv3Qq) > img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) {
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_SOY5H6, .message_SY_P2T) :is(.contents_2i8Bfm, .contents_9OQtot, .contents_CXA5dw, .contents_oITdBA, .contents_qZv3Qq) > img:is(.avatar_0FfRcL, .avatar_2i8Bfm, .avatar_J1Adu_, .avatar_QssfB5, .avatar_TBNqol, .avatar_WRLIGC, .avatar_Wg0Hyy, .avatar_XpIUHy, .avatar_YUoOxm, .avatar_ZlNLGi, .avatar_d8EjQE, .avatar_dRG8iT, .avatar_g6VwXp, .avatar_jPuNMC, .avatar_lXrdH_, .avatar_m-EqeQ, .avatar_oEq_gK, .avatar_oITdBA, .avatar_pFm3w0, .avatar_srJQZC, .avatar_vW8dhG, .avatar_yoCgi_, .avatar_zZJGmH, .avatar_z_gUBg) {
   content: var(--mb-loser-face) !important;
   background: #080e16 !important;
   object-fit: cover !important;
 }
 
 a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_ZbIvmP, .name_d8EjQE, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet),
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_Bu4Al8, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG),
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_Bu4Al8, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG),
 :is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN > div:only-child), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN > div:only-child)) .nickname_45OTue,
 :is(:is(:is(.inner_2x8-Qn, .inner_9U6LUN, .inner_P1YEjQ, .inner_TLgD1o, .inner_d8EjQE, .inner_loRtN1, .inner_omcAqa, .inner_rh88Fa, .inner_rmCN9_), .scrollerFade_S_xUx6):has(> :is(.body_7LZP3_, .body_A7qlid, .body_Bu4Al8, .body_JXWxLd, .body_NOlkhE, .body_SOY5H6, .body_ZbIvmP, .body_ifta5m, .body_nitlyF, .body_omcAqa, .body_rMw7KK, .body_vjD50_) > .container_rLvdfN > div:only-child), .profileContentInner_s3DB6Y:has(> .profileContentColumns_s3DB6Y > main > .profileBody_s3DB6Y > .container_rLvdfN > div:only-child)) .userTagUsername_C2XpHA,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_JXWxLd, .description_VhFsFg, .description_ifta5m, .description_nitlyF, .description_rMw7KK, .description_w6h4R2, .description_zS9TPG) > h3,
@@ -2422,7 +2414,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
 }
 
 a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_, .name_TBNqol, .name_TNyK-N, .name_Wo4EpK, .name_XH4OpX, .name_ZbIvmP, .name_hm_rAU, .name_yOdhm_) :is(.overflowButtonContainer_3gdX7C, .overflowTooltip_zln_tS, .overflowWrapper_yoCgi_, .overflow__WDjet)::after,
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG)::after,
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_4aSOFi, .message_SOY5H6, .message_SY_P2T) :is(.headerText_2i8Bfm, .headerText_4aSOFi, .headerText_6zZYhF, .headerText_Bce46W, .headerText_SOY5H6, .headerText_ZbIvmP, .headerText_ja4B1_) > :is(.username_2i8Bfm, .username_Iy0c7A, .username_Wo4EpK, .username_YUoOxm, .username_hm_rAU, .username_jPuNMC, .username_zS9TPG)::after,
 .container_w6h4R2:has(.critical-primary_F7qvhY):not(:has(:is(.primary_C9-Bm6, .primary_F7qvhY, .primary_SUIihK, .primary_nJgowo))) :is(.description_7LZP3_, .description_GsRAr8, .description_VhFsFg, .description_w6h4R2, .description_zS9TPG) strong::after {
   content: "LOSER";
   font-size: 1rem;
@@ -2537,7 +2529,7 @@ a[aria-label^="Account is blocked"] :is(.name_GsRAr8, .name_Iy0c7A, .name_J1Adu_
   font: 0.875rem/1.5 var(--code-font);
 }
 
-.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > path[d^="M23 12a11"]) :is(.message_SOY5H6, .message_SY_P2T) :is(.messageContent_2i8Bfm, .messageContent_2qmWP0, .messageContent_SOY5H6, .messageContent_bbJCi7, .messageContent_d13feb, .messageContent_k0hQNw, .messageContent_w20Das, .messageContent_yRVHqK)::after {
+.expanded_cKojhe:has(> .wrapper_2i8Bfm > .contents_2i8Bfm > .blockedSystemMessage_cKojhe > .iconContainer_bLMKT5 > .blockedIcon_cKojhe > :is(path[d^="M23 12a11"], path:only-child)) :is(.message_SOY5H6, .message_SY_P2T) :is(.messageContent_2i8Bfm, .messageContent_2qmWP0, .messageContent_SOY5H6, .messageContent_bbJCi7, .messageContent_d13feb, .messageContent_k0hQNw, .messageContent_w20Das, .messageContent_yRVHqK)::after {
   content: " *sniff*";
   font-style: italic;
   color: rgba(90, 176, 255, 0.8);
@@ -2984,4 +2976,32 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
 :is(.lookFilled_9OQtot, .lookFilled_uFkqU2):is(.colorBrand_9OQtot, .colorBrand_M3qk4j, .colorBrand_Q02kKo) > * > * > *,
 :is(.lookFilled_9OQtot, .lookFilled_uFkqU2):is(.colorBrand_9OQtot, .colorBrand_M3qk4j, .colorBrand_Q02kKo):hover {
   color: #1f2325 !important;
+}
+
+/* == THEME HEALTH == */
+html {
+  --mb-h-title: "";
+  --mb-h-servers: "";
+  --mb-h-channels: "";
+  --mb-h-panel: "";
+}
+
+html:not(:has(.leading_3zSH5d)) { --mb-h-title: " title-bar"; }
+html:not(:has(.wrapper_JJ-hgR)) { --mb-h-servers: " servers"; }
+html:not(:has(.sidebarList_pog62O)) { --mb-h-channels: " channels"; }
+html:not(:has(.panels_pog62O)) { --mb-h-panel: " user-panel"; }
+
+html:has([data-list-id="guildsnav"]):is(:not(:has(.leading_3zSH5d)), :not(:has(.wrapper_JJ-hgR)), :not(:has(.sidebarList_pog62O)), :not(:has(.panels_pog62O))) body::after {
+  content: "[ THEME NEEDS UPDATE:" var(--mb-h-title) var(--mb-h-servers) var(--mb-h-channels) var(--mb-h-panel) " ]";
+  position: fixed;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10000;
+  padding: 2px 8px;
+  font: 12px/1.4 var(--code-font);
+  color: #ff8a8a;
+  background: rgba(8, 14, 22, 0.9);
+  box-shadow: inset 0 0 0 1px #ff8a8a;
+  pointer-events: none;
 }
