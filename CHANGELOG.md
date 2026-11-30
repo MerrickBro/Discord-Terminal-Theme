@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.3.0
+- Channel list colors by type: text stays blue, voice and stage are amber, forums and media are lavender, announcements are pink, age-restricted channels are red, threads are dim lavender and category headers are mint.
+- Selected, unread, muted, connected and hovered channels keep their normal state colors.
+- Colors are variables (`--mb-ch-voice`, `--mb-ch-forum`, `--mb-ch-news`, `--mb-ch-nsfw`, `--mb-ch-thread`, `--mb-ch-category`).
+
 ## 3.2.7
 - Code blocks show their `[ CODE ]` / language header and `$ ` prompt again. Discord now wraps code in an extra container, which also left an empty gap above the text. The copy button sits in the header bar.
 - Theme health: if Discord renames the title bar, server list, channel list or user panel classes, a red `[ THEME NEEDS UPDATE: ... ]` tag appears at the top naming what broke.

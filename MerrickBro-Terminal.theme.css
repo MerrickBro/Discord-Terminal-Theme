@@ -1,7 +1,7 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.2.7
+ * @version 3.3.0
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
  * @source https://github.com/MerrickBro/terminal-theme
  * @website https://merrickbro.org
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.2.7";
+  --theme-version: "3.3.0";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -2976,6 +2976,57 @@ article:is(.embedAmazonMusic_XyW1ZT, .embedAppleMusic_XyW1ZT, .embedAuthorIcon_X
 :is(.lookFilled_9OQtot, .lookFilled_uFkqU2):is(.colorBrand_9OQtot, .colorBrand_M3qk4j, .colorBrand_Q02kKo) > * > * > *,
 :is(.lookFilled_9OQtot, .lookFilled_uFkqU2):is(.colorBrand_9OQtot, .colorBrand_M3qk4j, .colorBrand_Q02kKo):hover {
   color: #1f2325 !important;
+}
+
+/* == CHANNEL TYPES == */
+:root {
+  --mb-ch-voice: #ffd9a8;
+  --mb-ch-forum: #d4bcff;
+  --mb-ch-news: #ffb0c0;
+  --mb-ch-nsfw: #ff9a9a;
+  --mb-ch-thread: #a99cc8;
+  --mb-ch-category: #b0ffe0;
+}
+
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Voice"], [aria-label^="Stage"]) > .icon_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Voice"], [aria-label^="Stage"]) ~ .name_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Voice"], [aria-label^="Stage"]) ~ .name_TNyK-N > span {
+  color: var(--mb-ch-voice) !important;
+}
+
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Forum"], [aria-label^="Media"]) > .icon_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Forum"], [aria-label^="Media"]) ~ .name_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Forum"], [aria-label^="Media"]) ~ .name_TNyK-N > span {
+  color: var(--mb-ch-forum) !important;
+}
+
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Announcement"]) > .icon_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Announcement"]) ~ .name_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Announcement"]) ~ .name_TNyK-N > span {
+  color: var(--mb-ch-news) !important;
+}
+
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Text (Age-Restricted)"]) > .icon_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Text (Age-Restricted)"]) ~ .name_TNyK-N,
+.wrapper_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, .modeMuted_TNyK-N, .modeConnected_TNyK-N, :hover):not(#mbx) > * > .link_TNyK-N > .linkTop_TNyK-N > .iconContainer_TNyK-N:is([aria-label^="Text (Age-Restricted)"]) ~ .name_TNyK-N > span {
+  color: var(--mb-ch-nsfw) !important;
+}
+
+.wrapper_TNyK-N.typeThread_TNyK-N:not(.modeSelected_TNyK-N, .modeUnreadImportant_TNyK-N, :hover):not(#mbx) .name_TNyK-N {
+  color: var(--mb-ch-thread) !important;
+}
+
+.mainContent_yOdhm_ > .name_yOdhm_:not(#mbx),
+.mainContent_yOdhm_ > .name_yOdhm_ > .overflow__WDjet {
+  color: var(--mb-ch-category) !important;
+}
+
+.mainContent_yOdhm_ > .icon_yOdhm_ {
+  color: var(--mb-ch-category) !important;
+}
+
+.containerDefault_yOdhm_:hover .mainContent_yOdhm_ > .name_yOdhm_:not(#mbx) {
+  color: #ffffff !important;
 }
 
 /* == THEME HEALTH == */

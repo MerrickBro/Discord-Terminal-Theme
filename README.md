@@ -54,6 +54,7 @@ The settings at the top of the file control the main toggles:
 - `--scanline-display`: set to `block` for a permanent scanline overlay.
 - `--background-image`: the chat background image.
 - `--mb-blur`: the glass blur. Set to `none` if Discord feels slow.
+- `--mb-ch-voice`, `--mb-ch-forum`, `--mb-ch-news`, `--mb-ch-nsfw`, `--mb-ch-thread`, `--mb-ch-category`: channel list colors by type.
 - `--mb-loser-face`: the avatar image used for blocked users.
 
 ## --== Notes ==--
