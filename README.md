@@ -1,8 +1,10 @@
-# MerrickBro Terminal
+# Discord Terminal Theme
 
 A Discord theme built on [ClearVision V7](https://github.com/ClearVision/ClearVision-v7), restyled to match the retro CRT terminal look of [merrickbro.org](https://merrickbro.org).
 
 Light blue `#b0e0ff` on dark `#080e16`, the IBM 3270 font, square frames, dashed dividers, `> ` prompts and a boot screen on startup.
+
+Looking for Spotify? See [Spotify Terminal Theme](https://github.com/MerrickBro/Spotify-Terminal-Theme), the same look for Spicetify with colors that follow the album cover.
 
 ## --== Previews ==--
 
@@ -27,8 +29,10 @@ These are rendered from the theme file against mock Discord markup, so spacing c
 Instead of downloading the file, add this link in Settings, Themes, Online Themes:
 
 ```
-https://cdn.jsdelivr.net/gh/MerrickBro/terminal-theme@main/MerrickBro-Terminal.theme.css
+https://cdn.jsdelivr.net/gh/MerrickBro/Discord-Terminal-Theme@main/MerrickBro-Terminal.theme.css
 ```
+
+If you added the older `terminal-theme` link, replace it with this one.
 
 jsDelivr can take up to 12 hours to pick up a new version. Open the same link with `purge.jsdelivr.net` in place of `cdn.jsdelivr.net` to refresh it right away.
 
