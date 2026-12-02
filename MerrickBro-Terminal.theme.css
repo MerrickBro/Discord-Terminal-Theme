@@ -1,9 +1,9 @@
 /**
  * @name MerrickBro Terminal
  * @author MerrickBro
- * @version 3.3.1
+ * @version 3.3.2
  * @description A retro CRT terminal theme styled after the MerrickBro website. Built on ClearVision V7 by the ClearVision Team.
- * @source https://github.com/MerrickBro/terminal-theme
+ * @source https://github.com/MerrickBro/Discord-Terminal-Theme
  * @website https://merrickbro.org
  */
 
@@ -26,7 +26,7 @@
 
   --background-shading-percent: 72%;
   --theme-title: "> MERRICKBRO";
-  --theme-version: "3.3.1";
+  --theme-version: "3.3.2";
   --panel-opacity: 0.72;
   --scanline-opacity: 0;
   --scanline-display: none;
@@ -36,7 +36,7 @@
   --site-frame: #33383d;
   --site-highlight: #b0ffe0;
   --site-dash: linear-gradient(to right, #b0e0ff 75%, transparent 25%);
-  --background-image: url("https://raw.githubusercontent.com/MerrickBro/Terminal-Theme/main/assets/background-gray.jpg");
+  --background-image: url("https://raw.githubusercontent.com/MerrickBro/Discord-Terminal-Theme/main/assets/background-gray.jpg");
   --background-position: center;
   --background-size: cover;
   --background-attachment: scroll;

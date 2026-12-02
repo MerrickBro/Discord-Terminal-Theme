@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.3.2
+- The repo is now `Discord-Terminal-Theme`. The `@source` link, the default background image and the auto-update link point to the new name. If you added the older `terminal-theme` link in Vencord, replace it.
+- README links to the new Spotify Terminal Theme.
+
 ## 3.3.1
 - Performance: removed the theme health tag. Its page-wide `:has()` checks made every DOM change about 6x slower to restyle (199 ms vs 30 ms in a page-dump benchmark).
 - Blocked-message detection is back to the exact icon path only.
