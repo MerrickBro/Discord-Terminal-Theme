@@ -44,7 +44,7 @@ jsDelivr can take up to 12 hours to pick up a new version. Open the same link wi
 - **Glass panels:** the message bar, search bar, server list and account panel are see-through with a blur.
 - **Code blocks:** a header shows the language, like `[ LUA ]` or `[ JS ]`, and falls back to `[ CODE ]`.
 - **Voice:** a pulsing blue ring around whoever is speaking, square avatars, and framed call tiles.
-- **Loading screen:** `> CONNECTING TO DISCORD GATEWAY` with the tip shown as terminal text.
+- **Loading screen:** a looping boot log (`> connecting to gateway`, guilds, messages) above the tip, shown as terminal text.
 - **Chat:** `> X is typing_`, `[3]` mention tags, square server pills, and `[ LINK ]` / `[ EMBED ]` labels.
 - **Blocked users:** anyone you have blocked shows as **LOSER** with a joke avatar and profile. This only changes your own client. Delete the `BLOCKED USERS: LOSER` section to remove it.
 - **Easter egg:** a faint scanline sweeps the screen every few minutes.
@@ -55,7 +55,7 @@ The settings at the top of the file control the main toggles:
 
 - `--boot-screen`: set to `none` to skip the boot screen.
 - `--boot-length`: how long the boot screen plays.
-- `--scanline-display`: set to `block` for a permanent scanline overlay.
+- `--scanline-display`: set to `block` for a permanent scanline overlay, and raise `--scanline-opacity` above `0` (for example `0.25`) so it shows.
 - `--background-image`: the chat background image.
 - `--mb-blur`: the glass blur. Set to `none` if Discord feels slow.
 - `--mb-ch-voice`, `--mb-ch-forum`, `--mb-ch-news`, `--mb-ch-nsfw`, `--mb-ch-thread`, `--mb-ch-category`: channel list colors by type.
