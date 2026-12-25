@@ -41,7 +41,7 @@ jsDelivr can take up to 12 hours to pick up a new version. Open the same link wi
 - **Boot screen:** an ASCII banner and a loading readout play when Discord starts.
 - **Status bars:** status shows as a flat bar instead of a dot. Online is solid, idle is dotted, Do Not Disturb has a cut, streaming has two cuts, offline is faded, and typing blinks.
 - **Hollow everything:** buttons, switches, tabs, menus, badges, reactions and tooltips are square and outlined, never solid fills.
-- **Glass panels:** the message bar, search bar, server list and account panel are see-through with a blur.
+- **Glass panels:** the message bar, search bar, server list and account panel are dark, see-through tints. Only the search bar blurs what is behind it, to keep scrolling fast.
 - **Code blocks:** a header shows the language, like `[ LUA ]` or `[ JS ]`, and falls back to `[ CODE ]`.
 - **Voice:** a pulsing blue ring around whoever is speaking, square avatars, and framed call tiles.
 - **Loading screen:** a looping boot log (`> connecting to gateway`, guilds, messages) above the tip, shown as terminal text.
@@ -57,7 +57,7 @@ The settings at the top of the file control the main toggles:
 - `--boot-length`: how long the boot screen plays.
 - `--scanline-display`: set to `block` for a permanent scanline overlay, and raise `--scanline-opacity` above `0` (for example `0.25`) so it shows.
 - `--background-image`: the chat background image.
-- `--mb-blur`: the glass blur. Set to `none` if Discord feels slow.
+- `--mb-blur`: the search bar blur. Set to `none` if Discord feels slow.
 - `--mb-ch-voice`, `--mb-ch-forum`, `--mb-ch-news`, `--mb-ch-nsfw`, `--mb-ch-thread`, `--mb-ch-category`: channel list colors by type.
 - `--mb-loser-face`: the avatar image used for blocked users.
 
