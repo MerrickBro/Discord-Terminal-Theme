@@ -77,7 +77,8 @@ When a piece stops matching after Discord updates, refresh the class list and co
    ```
    Paste it into `classes.txt`.
 2. Optional, for better matches: run `copy(document.documentElement.outerHTML)` on the screens that broke and save each as an `.html` file.
-3. Convert:
+3. In the theme file, change each class that stopped matching to its name without the hash, for example `.usernameSpeaking_YUoOxm` to `[class*="usernameSpeaking_"]`. The script only converts selectors written this way and leaves exact class names as they are.
+4. Convert:
    ```
    python3 tools/exact-classes.py MerrickBro-Terminal.theme.css out.theme.css --classes classes.txt --dom page.html
    ```
